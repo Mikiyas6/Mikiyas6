@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="511" viewBox="0 0 1000 511" role="img" aria-labelledby="t">
+<title id="t">Skills: Languages: C++, C, Python, Dart, TypeScript, JavaScript, Go, Java, SQL; Backend &amp; APIs: FastAPI, REST, SQLAlchemy, Supabase, Auth, Clean Architecture; Mobile &amp; Frontend: Flutter, React, React Native, Next.js; Data: PostgreSQL, MongoDB, SQLite, Data Engineering, Analysis; DevOps &amp; Cloud: Docker, CI/CD, Cloud Infra, Git &amp; GitHub; CS Fundamentals: DSA, Competitive Programming, Algorithm Design, System Design</title>
+<style>
+  .sans{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif}
+  .mono{font-family:'JetBrains Mono', 'Fira Code', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace}
+  .fade{opacity:0;animation:fadeUp .8s cubic-bezier(.2,.7,.2,1) forwards}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important} .fade{opacity:1}}
+  
+</style>
+<defs>
+
+<linearGradient id="s-brand" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#A78BFA"/><stop offset=".5" stop-color="#22D3EE"/><stop offset="1" stop-color="#F472B6"/>
+</linearGradient>
+<linearGradient id="s-card" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#111833"/><stop offset="1" stop-color="#070A14"/>
+</linearGradient>
+<linearGradient id="s-edge" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#A78BFA" stop-opacity=".55"/>
+  <stop offset=".45" stop-color="#1E2A4A" stop-opacity=".9"/>
+  <stop offset="1" stop-color="#22D3EE" stop-opacity=".45"/>
+</linearGradient>
+<pattern id="s-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+  <circle cx="1.2" cy="1.2" r="1.2" fill="#FFFFFF" fill-opacity=".05"/>
+</pattern>
+<radialGradient id="s-area" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#22D3EE" stop-opacity=".55"/><stop offset="1" stop-color="#A78BFA" stop-opacity=".35"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="998" height="468" rx="18" fill="url(#s-card)"/><rect x="1" y="1" width="998" height="468" rx="18" fill="url(#s-dots)"/><rect x="1" y="1" width="998" height="468" rx="18" fill="none" stroke="url(#s-edge)" stroke-width="1.5"/>
+<text x="238" y="44" text-anchor="middle" class="mono" font-size="12.5" letter-spacing="3" fill="#22D3EE">ENGINEERING FOCUS</text>
+<polygon points="238.0,218.0 260.6,227.4 270.0,250.0 260.6,272.6 238.0,282.0 215.4,272.6 206.0,250.0 215.4,227.4" fill="none" stroke="#2A3866" stroke-opacity="0.4"/>
+<polygon points="238.0,186.0 283.3,204.7 302.0,250.0 283.3,295.3 238.0,314.0 192.7,295.3 174.0,250.0 192.7,204.7" fill="none" stroke="#2A3866" stroke-opacity="0.4"/>
+<polygon points="238.0,154.0 305.9,182.1 334.0,250.0 305.9,317.9 238.0,346.0 170.1,317.9 142.0,250.0 170.1,182.1" fill="none" stroke="#2A3866" stroke-opacity="0.4"/>
+<polygon points="238.0,122.0 328.5,159.5 366.0,250.0 328.5,340.5 238.0,378.0 147.5,340.5 110.0,250.0 147.5,159.5" fill="none" stroke="#2A3866" stroke-opacity="0.9"/>
+<line x1="238" y1="250" x2="238.0" y2="122.0" stroke="#2A3866" stroke-opacity=".5"/>
+<text x="238.0" y="97.8" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#8D9AC0">Backend &amp; APIs</text>
+<line x1="238" y1="250" x2="328.5" y2="159.5" stroke="#2A3866" stroke-opacity=".5"/>
+<text x="348.4" y="143.6" text-anchor="start" class="sans" font-size="12.5" font-weight="600" fill="#8D9AC0">Mobile</text>
+<line x1="238" y1="250" x2="366.0" y2="250.0" stroke="#2A3866" stroke-opacity=".5"/>
+<text x="394.2" y="254.0" text-anchor="start" class="sans" font-size="12.5" font-weight="600" fill="#8D9AC0">Algorithms</text>
+<line x1="238" y1="250" x2="328.5" y2="340.5" stroke="#2A3866" stroke-opacity=".5"/>
+<text x="348.4" y="364.4" text-anchor="start" class="sans" font-size="12.5" font-weight="600" fill="#8D9AC0">Frontend</text>
+<line x1="238" y1="250" x2="238.0" y2="378.0" stroke="#2A3866" stroke-opacity=".5"/>
+<text x="238.0" y="410.2" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#8D9AC0">Data</text>
+<line x1="238" y1="250" x2="147.5" y2="340.5" stroke="#2A3866" stroke-opacity=".5"/>
+<text x="127.6" y="364.4" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#8D9AC0">DevOps</text>
+<line x1="238" y1="250" x2="110.0" y2="250.0" stroke="#2A3866" stroke-opacity=".5"/>
+<text x="81.8" y="254.0" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#8D9AC0">AI / LLM</text>
+<line x1="238" y1="250" x2="147.5" y2="159.5" stroke="#2A3866" stroke-opacity=".5"/>
+<text x="127.6" y="143.6" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#8D9AC0">Leadership</text>
+<polygon points="238,250 238,250 238,250 238,250 238,250 238,250 238,250 238,250" fill="url(#s-area)" stroke="#22D3EE" stroke-width="2" stroke-linejoin="round"><animate attributeName="points" from="238,250 238,250 238,250 238,250 238,250 238,250 238,250 238,250" to="238.0,134.8 317.6,170.4 360.9,250.0 310.4,322.4 238.0,347.3 176.5,311.5 138.2,250.0 152.9,164.9" dur="1.4s" begin=".2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .7 .2 1"/></polygon>
+<circle cx="238.0" cy="134.8" r="4" fill="#0B1020" stroke="#22D3EE" stroke-width="2" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.5s" dur=".4s" fill="freeze"/></circle>
+<circle cx="317.6" cy="170.4" r="4" fill="#0B1020" stroke="#22D3EE" stroke-width="2" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.5s" dur=".4s" fill="freeze"/></circle>
+<circle cx="360.9" cy="250.0" r="4" fill="#0B1020" stroke="#22D3EE" stroke-width="2" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.5s" dur=".4s" fill="freeze"/></circle>
+<circle cx="310.4" cy="322.4" r="4" fill="#0B1020" stroke="#22D3EE" stroke-width="2" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.5s" dur=".4s" fill="freeze"/></circle>
+<circle cx="238.0" cy="347.3" r="4" fill="#0B1020" stroke="#22D3EE" stroke-width="2" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.5s" dur=".4s" fill="freeze"/></circle>
+<circle cx="176.5" cy="311.5" r="4" fill="#0B1020" stroke="#22D3EE" stroke-width="2" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.5s" dur=".4s" fill="freeze"/></circle>
+<circle cx="138.2" cy="250.0" r="4" fill="#0B1020" stroke="#22D3EE" stroke-width="2" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.5s" dur=".4s" fill="freeze"/></circle>
+<circle cx="152.9" cy="164.9" r="4" fill="#0B1020" stroke="#22D3EE" stroke-width="2" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.5s" dur=".4s" fill="freeze"/></circle>
+<line x1="470" y1="36" x2="470" y2="434" stroke="#1E2A4A"/>
+<g class="fade" style="animation-delay:0.15s">
+<rect x="500" y="29" width="4" height="14" rx="2" fill="#A78BFA"/>
+<text x="512" y="41" class="mono" font-size="12" letter-spacing="2" font-weight="700" fill="#A78BFA">LANGUAGES</text>
+<g transform="translate(500.0,52)"><rect width="43.9" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="21.9" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">C++</text></g>
+<g transform="translate(549.9,52)"><rect width="30.1" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="15.1" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">C</text></g>
+<g transform="translate(586.0,52)"><rect width="61.7" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="30.8" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">Python</text></g>
+<g transform="translate(653.7,52)"><rect width="47.9" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="24.0" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">Dart</text></g>
+<g transform="translate(707.7,52)"><rect width="87.6" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="43.8" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">TypeScript</text></g>
+<g transform="translate(801.3,52)"><rect width="87.6" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="43.8" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">JavaScript</text></g>
+<g transform="translate(894.9,52)"><rect width="37.0" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="18.5" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">Go</text></g>
+<g transform="translate(500.0,81)"><rect width="50.7" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="25.4" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">Java</text></g>
+<g transform="translate(556.7,81)"><rect width="46.4" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="23.2" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">SQL</text></g>
+</g>
+<g class="fade" style="animation-delay:0.27s">
+<rect x="500" y="123" width="4" height="14" rx="2" fill="#34D399"/>
+<text x="512" y="135" class="mono" font-size="12" letter-spacing="2" font-weight="700" fill="#34D399">BACKEND &amp; APIS</text>
+<g transform="translate(500.0,146)"><rect width="68.3" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="34.2" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">FastAPI</text></g>
+<g transform="translate(574.3,146)"><rect width="54.6" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="27.3" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">REST</text></g>
+<g transform="translate(634.9,146)"><rect width="97.0" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="48.5" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">SQLAlchemy</text></g>
+<g transform="translate(737.9,146)"><rect width="78.2" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="39.1" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">Supabase</text></g>
+<g transform="translate(822.1,146)"><rect width="47.9" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="24.0" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">Auth</text></g>
+<g transform="translate(500.0,175)"><rect width="134.2" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="67.1" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">Clean Architecture</text></g>
+</g>
+<g class="fade" style="animation-delay:0.39s">
+<rect x="500" y="217" width="4" height="14" rx="2" fill="#22D3EE"/>
+<text x="512" y="229" class="mono" font-size="12" letter-spacing="2" font-weight="700" fill="#22D3EE">MOBILE &amp; FRONTEND</text>
+<g transform="translate(500.0,240)"><rect width="63.0" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="31.5" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">Flutter</text></g>
+<g transform="translate(569.0,240)"><rect width="54.8" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="27.4" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">React</text></g>
+<g transform="translate(629.8,240)"><rect width="95.8" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="47.9" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">React Native</text></g>
+<g transform="translate(731.6,240)"><rect width="63.0" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="31.5" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">Next.js</text></g>
+</g>
+<g class="fade" style="animation-delay:0.51s">
+<rect x="500" y="282" width="4" height="14" rx="2" fill="#FBBF24"/>
+<text x="512" y="294" class="mono" font-size="12" letter-spacing="2" font-weight="700" fill="#FBBF24">DATA</text>
+<g transform="translate(500.0,305)"><rect width="93.0" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="46.5" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">PostgreSQL</text></g>
+<g transform="translate(599.0,305)"><rect width="76.7" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="38.3" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">MongoDB</text></g>
+<g transform="translate(681.7,305)"><rect width="61.4" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="30.7" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">SQLite</text></g>
+<g transform="translate(749.1,305)"><rect width="123.3" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="61.6" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">Data Engineering</text></g>
+<g transform="translate(878.4,305)"><rect width="72.6" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="36.3" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">Analysis</text></g>
+</g>
+<g class="fade" style="animation-delay:0.63s">
+<rect x="500" y="347" width="4" height="14" rx="2" fill="#F472B6"/>
+<text x="512" y="359" class="mono" font-size="12" letter-spacing="2" font-weight="700" fill="#F472B6">DEVOPS &amp; CLOUD</text>
+<g transform="translate(500.0,370)"><rect width="64.5" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="32.2" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">Docker</text></g>
+<g transform="translate(570.5,370)"><rect width="57.4" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="28.7" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">CI/CD</text></g>
+<g transform="translate(633.8,370)"><rect width="87.6" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="43.8" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">Cloud Infra</text></g>
+<g transform="translate(727.5,370)"><rect width="95.5" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="47.8" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">Git &amp; GitHub</text></g>
+</g>
+<g class="fade" style="animation-delay:0.75s">
+<rect x="500" y="412" width="4" height="14" rx="2" fill="#FB923C"/>
+<text x="512" y="424" class="mono" font-size="12" letter-spacing="2" font-weight="700" fill="#FB923C">CS FUNDAMENTALS</text>
+<g transform="translate(500.0,435)"><rect width="46.4" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="23.2" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">DSA</text></g>
+<g transform="translate(552.4,435)"><rect width="177.9" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="89.0" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">Competitive Programming</text></g>
+<g transform="translate(736.4,435)"><rect width="124.5" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="62.3" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">Algorithm Design</text></g>
+<g transform="translate(500.0,464)"><rect width="109.5" height="23" rx="7" fill="#111833" stroke="#2A3866"/><text x="54.8" y="16" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF7">System Design</text></g>
+</g>
+</svg>

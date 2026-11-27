@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="t">
-<title id="t">LeetCode mikitedi9: 1033 problems solved (Easy 256, Medium 647, Hard 130), global rank 32582</title>
+<title id="t">LeetCode mikitedi9: 1033 problems solved (Easy 256, Medium 647, Hard 130), global rank 32608</title>
 <style>
   .sans{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif}
   .mono{font-family:'JetBrains Mono', 'Fira Code', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace}
@@ -52,7 +52,7 @@
 <rect x="250" y="220" width="370" height="9" rx="4.5" fill="#1E2A4A"/>
 <rect x="250" y="220" width="0" height="9" rx="4.5" fill="#F87171"><animate attributeName="width" from="0" to="48.4" begin="0.60s" dur="1.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .7 .2 1"/></rect>
 <line x1="650" y1="36" x2="650" y2="234" stroke="#1E2A4A"/>
-<text x="672" y="96" class="sans" font-size="12" fill="#8D9AC0">Global rank</text><text x="672" y="126" class="sans" font-size="26" font-weight="800" fill="#22D3EE">#32,582</text>
+<text x="672" y="96" class="sans" font-size="12" fill="#8D9AC0">Global rank</text><text x="672" y="126" class="sans" font-size="26" font-weight="800" fill="#22D3EE">#32,608</text>
 <text x="822" y="96" class="sans" font-size="12" fill="#8D9AC0">Badges earned</text><text x="822" y="126" class="sans" font-size="26" font-weight="800" fill="#A78BFA">23</text>
 <text x="672" y="170" class="mono" font-size="11" letter-spacing="2" fill="#5B6890">TOP BADGES</text>
 <g transform="translate(672.0,182.0)"><rect width="116.9" height="24" rx="12.0" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".45"/><text x="58.4" y="16.1" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FBBF24">500 Days Badge</text></g>

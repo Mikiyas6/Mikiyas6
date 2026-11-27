@@ -13,7 +13,7 @@
   @media (prefers-reduced-motion:reduce){*{animation:none!important}}
   
 </style>
-<rect x="0" y="5" width="8" height="8" fill="#E4530F"/><text x="18" y="13" class="m" font-size="12" letter-spacing=".14em" font-weight="600">02</text><text x="48" y="13" class="m" font-size="12" letter-spacing=".14em">EXPERIENCE</text><text x="1000" y="13" text-anchor="end" class="cap">2024 — NOW</text><line x1="0" y1="24.5" x2="1000" y2="24.5" class="ink"/>
+<rect x="0" y="5" width="8" height="8" fill="#E4530F"/><text x="18" y="13" class="m" font-size="12" letter-spacing=".14em" font-weight="600">04</text><text x="48" y="13" class="m" font-size="12" letter-spacing=".14em">EXPERIENCE</text><text x="1000" y="13" text-anchor="end" class="cap">2024 — NOW</text><line x1="0" y1="24.5" x2="1000" y2="24.5" class="ink"/>
 <line x1="448.0" y1="44" x2="448.0" y2="408" class="hl" stroke-dasharray="2 4"/>
 <text x="454.0" y="54" class="cap">2024</text>
 <line x1="631.3" y1="44" x2="631.3" y2="408" class="hl" stroke-dasharray="2 4"/>

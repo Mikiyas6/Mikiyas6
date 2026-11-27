@@ -16,7 +16,8 @@ import sys
 import urllib.request
 from collections import defaultdict
 
-from svg_kit import (GENERATED, W, env_token, esc, fmt, header, load_profile, mix,
+from illustrations import ART
+from svg_kit import (GENERATED, W, env_token, esc, fmt, header, icon, load_profile, mix,
                      svg_open, text_w, wrap, write_both)
 
 UA = {"User-Agent": "profile-readme-builder"}
@@ -346,23 +347,57 @@ def leetcode_panel(t, lc):
     return "\n".join(out + ["</svg>"])
 
 
-def project_card(t, i, pr, live):
-    Wc, H = 495, 152
-    out = [svg_open(Wc, H, f"{pr['name']}: {pr['desc']}", t)]
+def _art_bg(t, x, y, w, h, cid):
+    return (f'<defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">'
+            f'<circle cx="1" cy="1" r=".9" fill="{t["rule"]}"/></pattern>'
+            f'<clipPath id="{cid}"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath></defs>'
+            f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="url(#dots)"/>')
+
+
+def _tech_row(t, x, y, pr, size=17):
+    out = []
+    for slug in pr["icons"]:
+        out.append(icon(slug, x, y, size, t["muted"]))
+        x += size + 14
+    for tag in pr.get("tags", []):
+        out.append(f'<text x="{x}" y="{y+size-4}" class="cap">{esc(tag)}</text>')
+        x += text_w(tag, 11.5, True) * 1.2 + 14
+    return "".join(out)
+
+
+def featured_card(t, i, pr):
+    Wc, H, split = 1000, 300, 400
+    out = [svg_open(Wc, H, f"{pr['name']}: {pr['tagline']}", t)]
+    out.append(_art_bg(t, split, 1, Wc - split - 1, H - 2, "art"))
+    out.append(f'<g clip-path="url(#art)">{ART[pr["art"]](t, split, 0, Wc - split, H)}</g>')
+    out.append(f'<line x1="{split-.5}" y1="0" x2="{split-.5}" y2="{H}" class="hl"/>')
     out.append(f'<rect x=".5" y=".5" width="{Wc-1}" height="{H-1}" rx="6" fill="none" stroke="{t["rule"]}"/>')
-    out.append(f'<text x="20" y="30" class="cap">P.{i:02d}</text>')
-    if pr.get("status"):
-        out.append(f'<rect x="{Wc-20-len(pr["status"])*11.5*.722-14:.1f}" y="21" width="7" height="7" fill="{t["accent"]}"/>'
-                   f'<text x="{Wc-20}" y="30" text-anchor="end" class="cap ac">{esc(pr["status"])}</text>')
-    elif live is not None:
-        out.append(f'<text x="{Wc-20}" y="30" text-anchor="end" class="cap">★ {live["stars"]}   ⑂ {live["forks"]}</text>')
-    out.append(f'<text x="20" y="64" font-size="18" font-weight="600" letter-spacing="-.01em">{esc(pr["name"])}</text>')
-    for j, ln in enumerate(wrap(pr["desc"], 13, Wc - 40)[:2]):
-        out.append(f'<text x="20" y="{89+j*18}" font-size="13" class="mu">{esc(ln)}</text>')
-    out.append(f'<line x1="20" y1="{H-37.5}" x2="{Wc-20}" y2="{H-37.5}" class="hl"/>')
-    out.append(f'<text x="20" y="{H-16}" class="cap">{esc("  /  ".join(s.upper() for s in pr["stack"]))}</text>')
-    if pr.get("repo"):
-        out.append(f'<text x="{Wc-20}" y="{H-16}" text-anchor="end" class="cap">REPO ↗</text>')
+    out.append(f'<text x="28" y="40" class="cap">P.{i:02d}</text>')
+    out.append(f'<rect x="76" y="31" width="8" height="8" fill="{t["accent"]}"/><text x="92" y="40" class="cap ac">{esc(pr["status"])}</text>')
+    out.append(f'<text x="26" y="92" font-size="36" font-weight="700" letter-spacing="-.03em">{esc(pr["name"])}</text>')
+    for j, ln in enumerate(wrap(pr["tagline"], 15, split - 60)[:2]):
+        out.append(f'<text x="28" y="{122+j*21}" font-size="15" class="mu">{esc(ln)}</text>')
+    fy = 176
+    for k, (lab, val) in enumerate(pr["facts"]):
+        y = fy + k * 26
+        out.append(f'<line x1="28" y1="{y-17.5}" x2="{split-28}" y2="{y-17.5}" class="hl"/>')
+        out.append(f'<text x="28" y="{y}" class="cap">{esc(lab)}</text><text x="120" y="{y}" font-size="13">{esc(val)}</text>')
+    out.append(_tech_row(t, 28, H - 42, pr, 18))
+    return "\n".join(out + ["</svg>"])
+
+
+def project_card(t, i, pr, live):
+    Wc, H, ah = 495, 280, 176
+    out = [svg_open(Wc, H, f"{pr['name']}: {pr['tagline']}", t)]
+    out.append(_art_bg(t, 1, 1, Wc - 2, ah - 1, "art"))
+    out.append(f'<g clip-path="url(#art)">{ART[pr["art"]](t, 0, 0, Wc, ah)}</g>')
+    out.append(f'<line x1="0" y1="{ah-.5}" x2="{Wc}" y2="{ah-.5}" class="hl"/>')
+    out.append(f'<rect x=".5" y=".5" width="{Wc-1}" height="{H-1}" rx="6" fill="none" stroke="{t["rule"]}"/>')
+    out.append(f'<text x="20" y="{ah+30}" font-size="18" font-weight="600" letter-spacing="-.01em">{esc(pr["name"])}</text>')
+    stat = f"★ {live['stars']}" if live is not None else ""
+    out.append(f'<text x="{Wc-20}" y="{ah+29}" text-anchor="end" class="cap">P.{i:02d}{"   " + stat if stat else ""}</text>')
+    out.append(f'<text x="20" y="{ah+52}" font-size="13.5" class="mu">{esc(pr["tagline"])}</text>')
+    out.append(_tech_row(t, 20, H - 34, pr, 16))
     return "\n".join(out + ["</svg>"])
 
 
@@ -390,7 +425,10 @@ def main():
         live = (gh or {}).get("repos", {}).get(pr.get("repo")) if pr.get("repo") else None
         if pr.get("repo") and live is None and (GENERATED / f"project-{i}-dark.svg").exists():
             continue  # keep last good card
-        write_both(GENERATED, f"project-{i}", project_card, i, pr, live)
+        if pr.get("featured"):
+            write_both(GENERATED, f"project-{i}", featured_card, i, pr)
+        else:
+            write_both(GENERATED, f"project-{i}", project_card, i, pr, live)
     try:
         write_both(GENERATED, "leetcode", leetcode_panel, fetch_leetcode(p["leetcode"]))
     except Exception as e:  # noqa: BLE001

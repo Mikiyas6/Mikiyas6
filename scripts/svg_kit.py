@@ -108,3 +108,23 @@ def header(t: dict, num: str, label: str, caption: str = "", w: int = W, y: int 
 
 def env_token() -> str | None:
     return os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+
+
+_ICONS = None
+
+
+def icon(slug: str, x: float, y: float, size: float, color: str) -> str:
+    """Simple Icons logo (CC0) as a filled path at (x, y), `size` px square."""
+    global _ICONS
+    if _ICONS is None:
+        _ICONS = json.loads((ROOT / "data" / "icons.json").read_text(encoding="utf-8"))
+    ic = _ICONS[slug]
+    return (f'<path transform="translate({x:.1f},{y:.1f}) scale({size/24:.4f})" d="{ic["d"]}" fill="{color}">'
+            f'<title>{esc(ic["title"])}</title></path>')
+
+
+def icon_title(slug: str) -> str:
+    global _ICONS
+    if _ICONS is None:
+        _ICONS = json.loads((ROOT / "data" / "icons.json").read_text(encoding="utf-8"))
+    return _ICONS[slug]["title"]

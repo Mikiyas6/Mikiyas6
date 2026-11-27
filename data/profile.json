@@ -1,412 +1,61 @@
 {
   "github": "Mikiyas6",
   "leetcode": "mikitedi9",
-  "name": "Mikiyas Teowodroes",
+  "name": ["Mikiyas", "Teowodroes"],
+  "title": "Fullstack Engineer",
   "location": "Kigali, Rwanda",
-  "roles": [
-    "Fullstack Engineer @ AyoTech",
-    "Project Leader @ Rateat",
-    "Flutter + FastAPI Developer",
-    "Ex Head of Academy @ A2SV",
-    "Top 1% LeetCode · 1,000+ solved",
-    "LLM Trainer on Claude @ Revelo"
+  "coords": "1.9441° S  30.0619° E",
+  "spec": [
+    ["NOW", "Fullstack Engineer, AyoTech"],
+    ["", "Project Lead, Rateat"],
+    ["BEFORE", "Head of Academy, A2SV"],
+    ["", "LLM Trainer on Claude, Revelo"],
+    ["STACK", "FastAPI · Flutter · React · Go"],
+    ["EDU", "B.Sc. Electrical & Computer Eng."]
   ],
-  "chips": [
-    "Kigali, Rwanda",
-    "Mobile · Web · Backend",
-    "Open to collaborate"
-  ],
-  "about": {
-    "file": "mikiyas.py",
-    "class": "Mikiyas",
-    "base": "Engineer, Leader",
-    "fields": [
-      [
-        "role",
-        "\"Fullstack Engineer @ AyoTech\""
-      ],
-      [
-        "based_in",
-        "\"Kigali, Rwanda\""
-      ],
-      [
-        "building",
-        "\"Rateat: what should I eat today?\""
-      ],
-      [
-        "stack",
-        "[\"Flutter\", \"FastAPI\", \"React\", \"Next.js\", \"Go\"]"
-      ],
-      [
-        "mentored",
-        "\"140+ engineers across 26 countries\""
-      ],
-      [
-        "leetcode",
-        "\"Top 1% · 1,000+ solved · 20 badges\""
-      ],
-      [
-        "education",
-        "\"B.Sc. Electrical & Computer Eng. (AAiT)\""
-      ]
-    ],
-    "method": "mission",
-    "returns": "\"Ship products people love, and grow the engineers who build them.\""
+  "impact": {
+    "caption": "A2SV ACADEMY · 2025–2026",
+    "items": [
+      {"value": "140", "unit": "+", "label": "Students mentored", "sub": "outreach to graduation"},
+      {"value": "26", "unit": "", "label": "Countries", "sub": "one cohort"},
+      {"value": "16", "unit": "", "label": "Educators led", "sub": "hired and coached"},
+      {"value": "90", "unit": "%", "label": "Satisfaction", "sub": "sustained"},
+      {"value": "+25", "unit": "%", "label": "Effectiveness", "sub": "program-wide"},
+      {"value": "1", "unit": "%", "pre": "top ", "label": "LeetCode", "sub": "1,000+ solved"}
+    ]
   },
-  "impact": [
-    {
-      "value": "140+",
-      "label": "Students mentored",
-      "sub": "outreach → graduation",
-      "pct": 100,
-      "color": "violet"
-    },
-    {
-      "value": "26",
-      "label": "Countries reached",
-      "sub": "across Africa & beyond",
-      "pct": 100,
-      "color": "cyan"
-    },
-    {
-      "value": "16",
-      "label": "Heads of Education led",
-      "sub": "hired, onboarded, coached",
-      "pct": 100,
-      "color": "pink"
-    },
-    {
-      "value": "90%+",
-      "label": "Student satisfaction",
-      "sub": "sustained at A2SV",
-      "pct": 90,
-      "color": "green"
-    },
-    {
-      "value": "+25%",
-      "label": "Program effectiveness",
-      "sub": "via targeted interventions",
-      "pct": 25,
-      "color": "amber"
-    },
-    {
-      "value": "Top 1%",
-      "label": "LeetCode worldwide",
-      "sub": "1,000+ problems solved",
-      "pct": 99,
-      "color": "orange"
-    }
-  ],
   "experience": [
-    {
-      "role": "Fullstack Engineer",
-      "org": "AyoTech",
-      "when": "Nov 2026 — Present",
-      "where": "Kigali, Rwanda",
-      "now": true,
-      "summary": "Agency × venture studio: practical digital products for businesses and everyday users.",
-      "tags": [
-        "Fullstack",
-        "Product",
-        "Venture Studio"
-      ]
-    },
-    {
-      "role": "AI Trainer · LLM & GenAI Specialist",
-      "org": "Revelo (Anthropic Claude project)",
-      "when": "Jan 2026 — May 2026",
-      "where": "Remote",
-      "summary": "Designed edge-case technical prompts and delivered RLHF data to sharpen Claude's reasoning.",
-      "tags": [
-        "LLM Evaluation",
-        "RLHF",
-        "Prompt Design"
-      ]
-    },
-    {
-      "role": "Fullstack Developer · Project Leader",
-      "org": "Rateat",
-      "when": "2025 — Present",
-      "where": "Kigali, Rwanda",
-      "now": true,
-      "summary": "Web and mobile dining platform with smart recommendations, multi-criteria search and real-time social features.",
-      "tags": [
-        "Flutter",
-        "Clean Architecture",
-        "Recommendations"
-      ]
-    },
-    {
-      "role": "Head of Academy",
-      "org": "Africa to Silicon Valley (A2SV)",
-      "when": "May 2025 — Nov 2026",
-      "where": "Kigali, Rwanda",
-      "summary": "Led 16 Heads of Education, guided 140+ students in 26 countries and raised program effectiveness by 25%.",
-      "tags": [
-        "Leadership",
-        "Mentorship",
-        "Operations"
-      ]
-    },
-    {
-      "role": "Flutter Developer & DSA Curriculum Designer",
-      "org": "Code2Codes",
-      "when": "Mar 2025 — Nov 2025",
-      "where": "Remote · Texas, USA",
-      "summary": "Built learner-focused Flutter apps and authored DSA modules for developers of every background.",
-      "tags": [
-        "Flutter",
-        "Dart",
-        "Curriculum"
-      ]
-    },
-    {
-      "role": "Backend Developer",
-      "org": "AfroChat AI",
-      "when": "Mar 2024 — May 2025",
-      "where": "Abuja, Nigeria",
-      "summary": "RESTful APIs and a text-to-image pipeline powering realistic AI character conversations in Flutter.",
-      "tags": [
-        "REST APIs",
-        "GenAI",
-        "Low Latency"
-      ]
-    }
+    {"role": "Fullstack Engineer", "org": "AyoTech", "where": "Kigali", "start": "2026-11", "end": null},
+    {"role": "AI Trainer, LLM & GenAI", "org": "Revelo · Anthropic Claude project", "where": "Remote", "start": "2026-01", "end": "2026-05"},
+    {"role": "Fullstack Developer, Project Lead", "org": "Rateat", "where": "Kigali", "start": "2025-01", "end": null},
+    {"role": "Head of Academy", "org": "Africa to Silicon Valley (A2SV)", "where": "Kigali", "start": "2025-05", "end": "2026-11"},
+    {"role": "Flutter Developer, DSA Curriculum", "org": "Code2Codes", "where": "Remote", "start": "2025-03", "end": "2025-11"},
+    {"role": "Backend Developer", "org": "AfroChat AI", "where": "Abuja", "start": "2024-03", "end": "2025-05"}
   ],
-  "radar": {
-    "title": "Engineering focus",
-    "axes": [
-      [
-        "Backend & APIs",
-        90
-      ],
-      [
-        "Mobile",
-        88
-      ],
-      [
-        "Algorithms",
-        96
-      ],
-      [
-        "Frontend",
-        80
-      ],
-      [
-        "Data",
-        76
-      ],
-      [
-        "DevOps",
-        68
-      ],
-      [
-        "AI / LLM",
-        78
-      ],
-      [
-        "Leadership",
-        94
-      ]
-    ]
-  },
   "stack": [
-    [
-      "Languages",
-      [
-        "C++",
-        "C",
-        "Python",
-        "Dart",
-        "TypeScript",
-        "JavaScript",
-        "Go",
-        "Java",
-        "SQL"
-      ]
-    ],
-    [
-      "Backend & APIs",
-      [
-        "FastAPI",
-        "REST",
-        "SQLAlchemy",
-        "Supabase",
-        "Auth",
-        "Clean Architecture"
-      ]
-    ],
-    [
-      "Mobile & Frontend",
-      [
-        "Flutter",
-        "React",
-        "React Native",
-        "Next.js"
-      ]
-    ],
-    [
-      "Data",
-      [
-        "PostgreSQL",
-        "MongoDB",
-        "SQLite",
-        "Data Engineering",
-        "Analysis"
-      ]
-    ],
-    [
-      "DevOps & Cloud",
-      [
-        "Docker",
-        "CI/CD",
-        "Cloud Infra",
-        "Git & GitHub"
-      ]
-    ],
-    [
-      "CS Fundamentals",
-      [
-        "DSA",
-        "Competitive Programming",
-        "Algorithm Design",
-        "System Design"
-      ]
-    ]
+    ["Languages", ["Python", "Dart", "TypeScript", "Go", "C++", "C", "JavaScript", "Java", "SQL"], 3],
+    ["Backend", ["FastAPI", "REST", "SQLAlchemy", "Supabase", "Auth", "Clean Architecture"], 2],
+    ["Mobile & Web", ["Flutter", "React", "Next.js", "React Native"], 2],
+    ["Data", ["PostgreSQL", "MongoDB", "SQLite", "Data Engineering"], 1],
+    ["Infra", ["Docker", "CI/CD", "Cloud", "Git"], 1],
+    ["Foundations", ["Algorithms", "Data Structures", "System Design", "Competitive Programming"], 2]
   ],
   "projects": [
-    {
-      "name": "Rateat",
-      "badge": "FLAGSHIP",
-      "desc": "Ends daily decision fatigue by answering “What to eat today?” Smart filtering matches people to local restaurants by budget and taste.",
-      "tags": [
-        "Flutter",
-        "Web",
-        "Clean Arch",
-        "Real-time"
-      ],
-      "glyph": "fork",
-      "color": "amber"
-    },
-    {
-      "name": "AfroChat AI",
-      "badge": "PRODUCTION",
-      "desc": "Backend and REST APIs for a Flutter app where users chat with AI characters, plus a text-to-image pipeline for personalised visuals.",
-      "tags": [
-        "REST APIs",
-        "GenAI",
-        "Text-to-Image",
-        "Flutter"
-      ],
-      "glyph": "chat",
-      "color": "pink"
-    },
-    {
-      "name": "Code2.codes",
-      "repo": "Code2.codes",
-      "desc": "Flutter learning app for Code2Codes: Google sign-in, Supabase backend and Riverpod state, built to make learning DSA stick.",
-      "tags": [
-        "Flutter",
-        "Supabase",
-        "Riverpod",
-        "OAuth"
-      ],
-      "glyph": "phone",
-      "color": "cyan"
-    },
-    {
-      "name": "Competitive Programming",
-      "repo": "Competitive-Prograrmming",
-      "desc": "1,000+ solved problems from the A2SV track: graphs, DP, greedy, data structures. The daily grind behind a Top 1% ranking.",
-      "tags": [
-        "Python",
-        "Algorithms",
-        "DSA",
-        "A2SV"
-      ],
-      "glyph": "brackets",
-      "color": "green"
-    },
-    {
-      "name": "The Wild Oasis",
-      "repo": "The-Wild-Oasis",
-      "desc": "Hotel operations dashboard: bookings, cabins, check-ins and analytics charts, backed by Supabase and React Query.",
-      "tags": [
-        "React",
-        "Supabase",
-        "React Query",
-        "Recharts"
-      ],
-      "glyph": "chart",
-      "color": "violet"
-    },
-    {
-      "name": "WorldWise",
-      "repo": "WorldWise",
-      "desc": "Interactive travel journal for pinning visited cities on a live map, with lazy loading and memoised state for smooth performance.",
-      "tags": [
-        "React",
-        "Leaflet",
-        "Context API",
-        "Router"
-      ],
-      "glyph": "globe",
-      "color": "cyan"
-    },
-    {
-      "name": "AfriNectar",
-      "repo": "AfriNectar",
-      "desc": "Responsive flower e-commerce storefront that empowers local farmers, with cart and checkout flows.",
-      "tags": [
-        "React",
-        "Redux Toolkit",
-        "Tailwind",
-        "Headless UI"
-      ],
-      "glyph": "flower",
-      "color": "pink"
-    },
-    {
-      "name": "Ethio Supply Chain",
-      "repo": "Ethio-Supply-Chain",
-      "desc": "Marketplace connecting Ethiopian producers (coffee, teff, handwoven goods) with customers worldwide.",
-      "tags": [
-        "React",
-        "Redux",
-        "Tailwind",
-        "Vite"
-      ],
-      "glyph": "box",
-      "color": "amber"
-    }
+    {"name": "Rateat", "status": "PRODUCTION", "desc": "Answers “what should I eat today?” by matching people to local restaurants on budget and taste.", "stack": ["Flutter", "Web", "Clean Arch", "Realtime"]},
+    {"name": "AfroChat AI", "status": "PRODUCTION", "desc": "Backend for a Flutter app where people chat with AI characters, plus a text-to-image pipeline.", "stack": ["REST", "GenAI", "Text-to-Image"]},
+    {"name": "Code2.codes", "repo": "Code2.codes", "desc": "Flutter learning app for Code2Codes, with Google sign-in, a Supabase backend and Riverpod state.", "stack": ["Flutter", "Supabase", "Riverpod"]},
+    {"name": "Competitive Programming", "repo": "Competitive-Prograrmming", "desc": "1,000+ solutions from the A2SV track: graphs, dynamic programming, greedy, data structures.", "stack": ["Python", "Algorithms"]},
+    {"name": "The Wild Oasis", "repo": "The-Wild-Oasis", "desc": "Hotel operations dashboard for bookings, cabins, check-ins and analytics.", "stack": ["React", "Supabase", "React Query"]},
+    {"name": "WorldWise", "repo": "WorldWise", "desc": "Travel journal that pins visited cities on a live map, with lazy loading and memoised state.", "stack": ["React", "Leaflet", "Router"]},
+    {"name": "AfriNectar", "repo": "AfriNectar", "desc": "Flower storefront that helps local farmers sell, with cart and checkout flows.", "stack": ["React", "Redux Toolkit", "Tailwind"]},
+    {"name": "Ethio Supply Chain", "repo": "Ethio-Supply-Chain", "desc": "Marketplace connecting Ethiopian producers of coffee, teff and textiles with buyers worldwide.", "stack": ["React", "Redux", "Vite"]}
   ],
   "education": [
-    {
-      "title": "B.Sc. Electrical & Computer Engineering",
-      "org": "Addis Ababa Institute of Technology (AAiT)",
-      "when": "2018 — 2023",
-      "note": "Competitive, multidisciplinary, project-based engineering program."
-    },
-    {
-      "title": "Competitive Programming & Coding Academy",
-      "org": "Africa to Silicon Valley (A2SV), Google-backed",
-      "when": "2023 — 2024",
-      "note": "Elite program placing graduates at Google, Amazon, Bloomberg and LinkedIn."
-    }
+    {"title": "B.Sc. Electrical & Computer Engineering", "org": "Addis Ababa Institute of Technology", "when": "2018–2023"},
+    {"title": "Competitive Programming Academy", "org": "A2SV, Google-backed", "when": "2023–2024"}
   ],
-  "volunteering": [
-    {
-      "title": "Student Mentor & Academic Coach",
-      "org": "A2SV",
-      "when": "2025",
-      "note": "Weekly coaching and mock interviews for competitive tech interviews."
-    },
-    {
-      "title": "Quality Control Reviewer",
-      "org": "Kelem Tutors",
-      "when": "2024",
-      "note": "Reviewed learning material from a team of 8 content preparers."
-    }
-  ],
-  "quote": "Ship products people love, and grow the engineers who build them."
+  "community": [
+    {"title": "Student Mentor & Academic Coach", "org": "A2SV", "when": "2025"},
+    {"title": "Quality Control Reviewer", "org": "Kelem Tutors", "when": "2024"}
+  ]
 }

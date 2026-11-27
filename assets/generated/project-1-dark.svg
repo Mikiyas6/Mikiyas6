@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="152" viewBox="0 0 495 152" role="img" aria-label="Rateat: Answers “what should I eat today?” by matching people to local restaurants on budget and taste.">
+<title>Rateat: Answers “what should I eat today?” by matching people to local restaurants on budget and taste.</title>
+<style>
+  text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#E6EDF3}
+  .m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-variant-numeric:tabular-nums}
+  .mu{fill:#8B949E}
+  .ac{fill:#FF6B2C}
+  .cap{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:11.5px;letter-spacing:.12em;fill:#8B949E}
+  .hl{stroke:#30363D;stroke-width:1;shape-rendering:crispEdges}
+  .ink{stroke:#E6EDF3;stroke-width:1;shape-rendering:crispEdges}
+  .live{animation:live 1.6s ease-in-out infinite}
+  @keyframes live{0%,100%{opacity:1}50%{opacity:.25}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  
+</style>
+<rect x=".5" y=".5" width="494" height="151" rx="6" fill="none" stroke="#30363D"/>
+<text x="20" y="30" class="cap">P.01</text>
+<rect x="378.0" y="21" width="7" height="7" fill="#FF6B2C"/><text x="475" y="30" text-anchor="end" class="cap ac">PRODUCTION</text>
+<text x="20" y="64" font-size="18" font-weight="600" letter-spacing="-.01em">Rateat</text>
+<text x="20" y="89" font-size="13" class="mu">Answers “what should I eat today?” by matching people to local restaurants</text>
+<text x="20" y="107" font-size="13" class="mu">on budget and taste.</text>
+<line x1="20" y1="114.5" x2="475" y2="114.5" class="hl"/>
+<text x="20" y="136" class="cap">FLUTTER  /  WEB  /  CLEAN ARCH  /  REALTIME</text>
+</svg>

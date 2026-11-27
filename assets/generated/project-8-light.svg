@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="152" viewBox="0 0 495 152" role="img" aria-label="Ethio Supply Chain: Marketplace connecting Ethiopian producers of coffee, teff and textiles with buyers worldwide.">
+<title>Ethio Supply Chain: Marketplace connecting Ethiopian producers of coffee, teff and textiles with buyers worldwide.</title>
+<style>
+  text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#1F2328}
+  .m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-variant-numeric:tabular-nums}
+  .mu{fill:#59636E}
+  .ac{fill:#E4530F}
+  .cap{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:11.5px;letter-spacing:.12em;fill:#59636E}
+  .hl{stroke:#D0D7DE;stroke-width:1;shape-rendering:crispEdges}
+  .ink{stroke:#1F2328;stroke-width:1;shape-rendering:crispEdges}
+  .live{animation:live 1.6s ease-in-out infinite}
+  @keyframes live{0%,100%{opacity:1}50%{opacity:.25}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  
+</style>
+<rect x=".5" y=".5" width="494" height="151" rx="6" fill="none" stroke="#D0D7DE"/>
+<text x="20" y="30" class="cap">P.08</text>
+<text x="475" y="30" text-anchor="end" class="cap">★ 0   ⑂ 0</text>
+<text x="20" y="64" font-size="18" font-weight="600" letter-spacing="-.01em">Ethio Supply Chain</text>
+<text x="20" y="89" font-size="13" class="mu">Marketplace connecting Ethiopian producers of coffee, teff and textiles with</text>
+<text x="20" y="107" font-size="13" class="mu">buyers worldwide.</text>
+<line x1="20" y1="114.5" x2="475" y2="114.5" class="hl"/>
+<text x="20" y="136" class="cap">REACT  /  REDUX  /  VITE</text>
+<text x="475" y="136" text-anchor="end" class="cap">REPO ↗</text>
+</svg>

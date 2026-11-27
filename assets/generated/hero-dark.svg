@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="Mikiyas Teowodroes, Fullstack Engineer, Kigali, Rwanda">
+<title>Mikiyas Teowodroes, Fullstack Engineer, Kigali, Rwanda</title>
+<style>
+  text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#E6EDF3}
+  .m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-variant-numeric:tabular-nums}
+  .mu{fill:#8B949E}
+  .ac{fill:#FF6B2C}
+  .cap{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:11.5px;letter-spacing:.12em;fill:#8B949E}
+  .hl{stroke:#30363D;stroke-width:1;shape-rendering:crispEdges}
+  .ink{stroke:#E6EDF3;stroke-width:1;shape-rendering:crispEdges}
+  .live{animation:live 1.6s ease-in-out infinite}
+  @keyframes live{0%,100%{opacity:1}50%{opacity:.25}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  
+</style>
+<text x="0" y="13" class="cap">FULLSTACK ENGINEER · KIGALI, RWANDA</text>
+<text x="1000" y="13" text-anchor="end" class="cap">1.9441° S  30.0619° E</text>
+<line x1="0" y1="24.5" x2="1000" y2="24.5" class="ink"/>
+<text x="-4" y="112" font-size="80" font-weight="700" letter-spacing="-.04em">Mikiyas</text>
+<text x="-4" y="190" font-size="80" font-weight="700" letter-spacing="-.04em">Teowodroes<tspan class="ac">.</tspan></text>
+<text x="610" y="64" class="cap">NOW</text>
+<text x="700" y="64" font-size="14">Fullstack Engineer, AyoTech</text>
+<text x="700" y="91" font-size="14">Project Lead, Rateat</text>
+<text x="610" y="118" class="cap">BEFORE</text>
+<line x1="610" y1="100.5" x2="1000" y2="100.5" class="hl"/>
+<text x="700" y="118" font-size="14">Head of Academy, A2SV</text>
+<text x="700" y="145" font-size="14">LLM Trainer on Claude, Revelo</text>
+<text x="610" y="172" class="cap">STACK</text>
+<line x1="610" y1="154.5" x2="1000" y2="154.5" class="hl"/>
+<text x="700" y="172" font-size="14">FastAPI · Flutter · React · Go</text>
+<text x="610" y="199" class="cap">EDU</text>
+<line x1="610" y1="181.5" x2="1000" y2="181.5" class="hl"/>
+<text x="700" y="199" font-size="14">B.Sc. Electrical &amp; Computer Eng.</text>
+<line x1="610" y1="208.5" x2="1000" y2="208.5" class="hl"/>
+<text x="0" y="238" class="cap">SIGNAL · GITHUB CONTRIBUTIONS PER WEEK · LAST 52 WEEKS</text>
+<text x="1000" y="238" text-anchor="end" class="cap">204 TOTAL</text>
+<line x1="0" y1="306.5" x2="1000" y2="306.5" class="hl"/>
+<line x1="0.0" y1="306" x2="0.0" y2="311" class="hl"/>
+<line x1="76.9" y1="306" x2="76.9" y2="311" class="hl"/>
+<line x1="153.8" y1="306" x2="153.8" y2="311" class="hl"/>
+<line x1="230.8" y1="306" x2="230.8" y2="311" class="hl"/>
+<line x1="307.7" y1="306" x2="307.7" y2="311" class="hl"/>
+<line x1="384.6" y1="306" x2="384.6" y2="311" class="hl"/>
+<line x1="461.5" y1="306" x2="461.5" y2="311" class="hl"/>
+<line x1="538.5" y1="306" x2="538.5" y2="311" class="hl"/>
+<line x1="615.4" y1="306" x2="615.4" y2="311" class="hl"/>
+<line x1="692.3" y1="306" x2="692.3" y2="311" class="hl"/>
+<line x1="769.2" y1="306" x2="769.2" y2="311" class="hl"/>
+<line x1="846.2" y1="306" x2="846.2" y2="311" class="hl"/>
+<line x1="923.1" y1="306" x2="923.1" y2="311" class="hl"/>
+<line x1="1000.0" y1="306" x2="1000.0" y2="311" class="hl"/>
+<path d="M0,306 V306.0 H18.9 V297.1 H37.7 V306.0 H56.6 V306.0 H75.5 V306.0 H94.3 V306.0 H113.2 V306.0 H132.1 V300.7 H150.9 V269.7 H169.8 V306.0 H188.7 V293.9 H207.5 V306.0 H226.4 V291.0 H245.3 V306.0 H264.2 V306.0 H283.0 V306.0 H301.9 V306.0 H320.8 V293.9 H339.6 V306.0 H358.5 V306.0 H377.4 V297.1 H396.2 V265.6 H415.1 V288.3 H434.0 V274.0 H452.8 V285.7 H471.7 V306.0 H490.6 V300.7 H509.4 V306.0 H528.3 V306.0 H547.2 V306.0 H566.0 V306.0 H584.9 V306.0 H603.8 V276.2 H622.6 V274.0 H641.5 V285.7 H660.4 V306.0 H679.2 V306.0 H698.1 V254.0 H717.0 V291.0 H735.8 V300.7 H754.7 V300.7 H773.6 V283.2 H792.5 V267.6 H811.3 V297.1 H830.2 V306.0 H849.1 V306.0 H867.9 V306.0 H886.8 V267.6 H905.7 V271.8 H924.5 V271.8 H943.4 V306.0 H962.3 V257.8 H981.1 V291.0 H1000.0" fill="none" stroke="#E6EDF3" stroke-width="1.5" stroke-linejoin="miter"/>
+<circle class="live" cx="996" cy="291.0" r="3.5" fill="#FF6B2C"/>
+<line x1="0" y1="328.5" x2="1000" y2="328.5" class="ink"/>
+</svg>

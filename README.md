@@ -1,136 +1,74 @@
-<!--
-  Hi! This profile is generated. Edit content in data/profile.json; the
-  "Refresh profile" GitHub Action rebuilds every SVG in assets/ and refreshes
-  live stats twice a day. Hand-tuned layout lives in scripts/build_static.py.
--->
+<!-- Generated profile. Edit data/profile.json; the "Refresh profile" Action rebuilds assets/ and live stats. -->
 
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/hero-dark.svg"><img src="assets/generated/hero-light.svg" width="100%" alt="Mikiyas Teowodroes, Fullstack Engineer, Kigali, Rwanda"></picture>
 
-<img src="assets/hero.svg" width="100%" alt="Mikiyas Teowodroes: Fullstack Mobile and Web Engineer, Project Leader, Head of Academy" />
+I build backends in FastAPI and apps in Flutter, and I lead the teams that ship them. I'm currently a fullstack engineer at **AyoTech** in Kigali and project lead on **Rateat**, a web and mobile app that answers "what should I eat today?". Before that I ran the academy at **A2SV**, leading 16 educators and guiding 140+ engineers across 26 countries. I also worked on training Anthropic's Claude for technical reasoning.
+
+[LinkedIn](https://linkedin.com/in/mikiyas-teowodroes) · [Email](mailto:mikitedi9@gmail.com) · [LeetCode](https://leetcode.com/mikitedi9/) · [Codeforces](https://codeforces.com/profile/mikitedi9) · [HackerRank](https://www.hackerrank.com/profile/mikitedi9) · [X](https://x.com/MTewodroes) · [Telegram](https://t.me/SteveSpiros)
 
 <br/>
 
-<a href="https://linkedin.com/in/mikiyas-teowodroes"><img src="https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn"/></a>
-<a href="mailto:mikitedi9@gmail.com"><img src="https://img.shields.io/badge/Email-0B1020?style=for-the-badge&logo=gmail&logoColor=F472B6" alt="Email"/></a>
-<a href="https://leetcode.com/mikitedi9/"><img src="https://img.shields.io/badge/LeetCode-0B1020?style=for-the-badge&logo=leetcode&logoColor=FBBF24" alt="LeetCode"/></a>
-<a href="https://codeforces.com/profile/mikitedi9"><img src="https://img.shields.io/badge/Codeforces-0B1020?style=for-the-badge&logo=codeforces&logoColor=A78BFA" alt="Codeforces"/></a>
-<a href="https://www.hackerrank.com/profile/mikitedi9"><img src="https://img.shields.io/badge/HackerRank-0B1020?style=for-the-badge&logo=hackerrank&logoColor=34D399" alt="HackerRank"/></a>
-<a href="https://x.com/MTewodroes"><img src="https://img.shields.io/badge/X-0B1020?style=for-the-badge&logo=x&logoColor=E6EDF7" alt="X"/></a>
-<a href="https://t.me/SteveSpiros"><img src="https://img.shields.io/badge/Telegram-0B1020?style=for-the-badge&logo=telegram&logoColor=22D3EE" alt="Telegram"/></a>
-
-<img src="https://komarev.com/ghpvc/?username=Mikiyas6&label=profile%20views&color=7C3AED&style=flat-square" alt="Profile views"/>
-<a href="https://github.com/Mikiyas6?tab=followers"><img src="https://img.shields.io/github/followers/Mikiyas6?label=followers&style=flat-square&color=22D3EE&labelColor=0B1020" alt="Followers"/></a>
-<img src="https://img.shields.io/github/stars/Mikiyas6?label=stars&style=flat-square&color=FBBF24&labelColor=0B1020" alt="Stars"/>
-<img src="https://img.shields.io/badge/based%20in-Kigali%2C%20Rwanda-34D399?style=flat-square&labelColor=0B1020" alt="Based in Kigali, Rwanda"/>
-
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg"><img src="assets/impact-light.svg" width="100%" alt="Impact: 140+ students mentored, 26 countries, 16 educators led, 90% satisfaction, +25% program effectiveness, top 1% on LeetCode"></picture>
 
 <br/>
 
-<img src="assets/titles/01-about.svg" width="100%" alt="01: About"/>
-
-<img src="assets/about.svg" width="100%" alt="About me, written as a Python class"/>
-
-I build **scalable FastAPI backends** and **polished Flutter apps**, and I lead the people who ship them.
-Today I'm a **Fullstack Engineer at AyoTech** in Kigali and **Project Leader of Rateat**, a web + mobile platform that answers *"What should I eat today?"*.
-Before that I was **Head of Academy at [A2SV](https://a2sv.org)**, where I led 16 Heads of Education and guided 140+ engineers across 26 countries. I also trained Anthropic's Claude on hard technical reasoning as an LLM specialist at Revelo.
-
-<br/>
-
-<img src="assets/titles/02-impact.svg" width="100%" alt="02: Impact"/>
-
-<img src="assets/impact.svg" width="100%" alt="Impact: 140+ students mentored, 26 countries, 16 Heads of Education led, 90%+ satisfaction, +25% program effectiveness, Top 1% on LeetCode"/>
-
-<br/>
-
-<img src="assets/titles/03-experience.svg" width="100%" alt="03: Experience"/>
-
-<img src="assets/experience.svg" width="100%" alt="Experience timeline"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg"><img src="assets/experience-light.svg" width="100%" alt="Experience timeline"></picture>
 
 <details>
-<summary><b>📄 Read the full experience breakdown</b></summary>
+<summary><sub>Full experience notes</sub></summary>
 <br/>
 
-| Role | Highlights |
-|:--|:--|
-| **Fullstack Engineer** · AyoTech<br/><sub>Nov 2026 – Present · Kigali</sub> | Builds practical, user-friendly products inside a dual-engine model: a client-facing software agency plus an internal venture studio, each feeding insights into the other. |
-| **AI Trainer, LLM & GenAI Specialist** · Revelo<br/><sub>Jan 2026 – May 2026 · Remote</sub> | Evaluated Claude's output on highly technical reasoning tasks, designed edge-case prompts that probe the model's limits, and delivered structured RLHF data that improves its reasoning. |
-| **Fullstack Developer · Project Leader** · Rateat<br/><sub>2025 – Present · Kigali</sub> | Built the web + mobile dining platform. Engineered smart filtering that matches users to restaurants by budget and taste. Uses clean architecture with multi-criteria search, pricing insights, crowd-sourced ratings and real-time social features. |
-| **Head of Academy** · A2SV<br/><sub>May 2025 – Nov 2026 · Kigali</sub> | Mentored 140+ students in 26 countries from outreach to graduation. Built and managed a team of 16 Heads of Education. Raised program effectiveness by 25% with systematic follow-ups and at-risk interventions. |
-| **Flutter Developer & DSA Curriculum Designer** · Code2Codes<br/><sub>Mar 2025 – Nov 2025 · Remote</sub> | Shipped mobile apps that measurably raised learner engagement and retention, and wrote approachable DSA modules with a team of educators, designers and engineers spread across time zones. |
-| **Backend Developer** · AfroChat AI<br/><sub>Mar 2024 – May 2025 · Abuja</sub> | Built the server-side logic and REST APIs behind AI-character conversations, integrated a text-to-image pipeline, and tuned the data flow between generative models and the Flutter client for low latency. |
+**Fullstack Engineer · AyoTech** · Nov 2026 – now  
+Practical products for businesses and everyday users, inside a software agency and venture studio that feed ideas into each other.
+
+**AI Trainer, LLM & GenAI · Revelo (Anthropic Claude project)** · Jan – May 2026  
+Evaluated model reasoning on hard technical tasks, designed edge-case prompts, and produced RLHF data that corrects logical errors and incomplete solutions.
+
+**Fullstack Developer, Project Lead · Rateat** · 2025 – now  
+Web and mobile dining platform. Recommendation filters by budget and taste, multi-criteria search, pricing insights, crowd-sourced ratings and real-time social features, all on a clean architecture.
+
+**Head of Academy · A2SV** · May 2025 – Nov 2026  
+Guided 140+ students in 26 countries from outreach to graduation. Built a team of 16 Heads of Education with onboarding, performance tracking and coaching. Raised program effectiveness by 25%.
+
+**Flutter Developer, DSA Curriculum · Code2Codes** · Mar – Nov 2025  
+Shipped mobile apps that raised learner engagement and retention, and wrote approachable DSA modules.
+
+**Backend Developer · AfroChat AI** · Mar 2024 – May 2025  
+Server logic and REST APIs for AI character conversations, a text-to-image pipeline, and low-latency data flow between the models and the Flutter client.
 
 </details>
 
 <br/>
 
-<img src="assets/titles/04-stack.svg" width="100%" alt="04: Tech stack"/>
-
-<img src="assets/skills.svg" width="100%" alt="Skills radar and categorised tech stack"/>
-
-<div align="center">
-<br/>
-<img src="https://skillicons.dev/icons?i=cpp,c,py,dart,ts,js,go,java&theme=dark&perline=8" alt="Languages"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,flutter,react,nextjs,supabase,postgres,mongodb,sqlite&theme=dark&perline=8" alt="Frameworks and data"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,linux,redux,tailwind,figma&theme=dark&perline=8" alt="Tooling"/>
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Stack"></picture>
 
 <br/>
 
-<img src="assets/titles/05-projects.svg" width="100%" alt="05: Projects"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg"><img src="assets/work-light.svg" width="100%" alt="Selected work"></picture>
 
-<p align="center">
-  <!-- Add live links for Rateat / AfroChat AI by wrapping these <img> tags in <a href="…"> -->
-  <img src="assets/generated/project-1.svg" width="49%" alt="Rateat"/>
-  <img src="assets/generated/project-2.svg" width="49%" alt="AfroChat AI"/>
-  <a href="https://github.com/Mikiyas6/Code2.codes"><img src="assets/generated/project-3.svg" width="49%" alt="Code2.codes"/></a>
-  <a href="https://github.com/Mikiyas6/Competitive-Prograrmming"><img src="assets/generated/project-4.svg" width="49%" alt="Competitive Programming"/></a>
-  <a href="https://github.com/Mikiyas6/The-Wild-Oasis"><img src="assets/generated/project-5.svg" width="49%" alt="The Wild Oasis"/></a>
-  <a href="https://github.com/Mikiyas6/WorldWise"><img src="assets/generated/project-6.svg" width="49%" alt="WorldWise"/></a>
-  <a href="https://github.com/Mikiyas6/AfriNectar"><img src="assets/generated/project-7.svg" width="49%" alt="AfriNectar"/></a>
-  <a href="https://github.com/Mikiyas6/Ethio-Supply-Chain"><img src="assets/generated/project-8.svg" width="49%" alt="Ethio Supply Chain"/></a>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-1-dark.svg"><img src="assets/generated/project-1-light.svg" width="49%" alt="Rateat"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-2-dark.svg"><img src="assets/generated/project-2-light.svg" width="49%" alt="AfroChat AI"></picture>
+<a href="https://github.com/Mikiyas6/Code2.codes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-3-dark.svg"><img src="assets/generated/project-3-light.svg" width="49%" alt="Code2.codes"></picture></a>
+<a href="https://github.com/Mikiyas6/Competitive-Prograrmming"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-4-dark.svg"><img src="assets/generated/project-4-light.svg" width="49%" alt="Competitive Programming"></picture></a>
+<a href="https://github.com/Mikiyas6/The-Wild-Oasis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-5-dark.svg"><img src="assets/generated/project-5-light.svg" width="49%" alt="The Wild Oasis"></picture></a>
+<a href="https://github.com/Mikiyas6/WorldWise"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-6-dark.svg"><img src="assets/generated/project-6-light.svg" width="49%" alt="WorldWise"></picture></a>
+<a href="https://github.com/Mikiyas6/AfriNectar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-7-dark.svg"><img src="assets/generated/project-7-light.svg" width="49%" alt="AfriNectar"></picture></a>
+<a href="https://github.com/Mikiyas6/Ethio-Supply-Chain"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-8-dark.svg"><img src="assets/generated/project-8-light.svg" width="49%" alt="Ethio Supply Chain"></picture></a>
 </p>
 
 <br/>
 
-<img src="assets/titles/06-analytics.svg" width="100%" alt="06: GitHub analytics"/>
-
-<p align="center">
-  <img src="assets/generated/stats-overview.svg" width="49%" alt="GitHub stats"/>
-  <img src="assets/generated/stats-languages.svg" width="49%" alt="Most used languages"/>
-  <img src="assets/generated/stats-activity.svg" width="99%" alt="Contribution activity"/>
-</p>
-
-<p align="center">
-  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="99%" alt="3D contribution calendar"/>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="assets/generated/snake-light.svg"/>
-    <img src="assets/generated/snake-dark.svg" width="99%" alt="Snake eating my contribution graph"/>
-  </picture>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/github-dark.svg"><img src="assets/generated/github-light.svg" width="100%" alt="GitHub activity, contribution heatmap and languages"></picture>
 
 <br/>
 
-<img src="assets/titles/07-problem-solving.svg" width="100%" alt="07: Competitive programming"/>
-
-<a href="https://leetcode.com/mikitedi9/"><img src="assets/generated/leetcode.svg" width="100%" alt="LeetCode stats"/></a>
+<a href="https://leetcode.com/mikitedi9/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-dark.svg"><img src="assets/generated/leetcode-light.svg" width="100%" alt="LeetCode problem solving stats"></picture></a>
 
 <br/>
 
-<img src="assets/titles/08-education.svg" width="100%" alt="08: Education and community"/>
-
-<img src="assets/education.svg" width="100%" alt="Education: B.Sc. Electrical and Computer Engineering at AAiT; A2SV Competitive Programming Academy. Community: A2SV mentor, Kelem Tutors reviewer"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.svg"><img src="assets/education-light.svg" width="100%" alt="Education and community"></picture>
 
 <br/>
 
-<img src="assets/footer.svg" width="100%" alt="Ship products people love, and grow the engineers who build them."/>
-
-<div align="center">
-<sub>Stats refresh automatically twice a day via GitHub Actions · Designed &amp; generated from <a href="data/profile.json"><code>data/profile.json</code></a></sub>
-</div>
+<sub>Figures are generated from <a href="data/profile.json"><code>data/profile.json</code></a> and live data, refreshed twice a day by GitHub Actions.</sub>

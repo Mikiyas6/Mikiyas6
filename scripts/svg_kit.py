@@ -1,13 +1,13 @@
-"""Shared design tokens and SVG helpers for the profile assets.
+"""Design system for the profile figures.
 
-Everything here is stdlib-only so the GitHub Action needs no installs.
-SVGs are rendered by GitHub through <img>, so: no JS, no external fonts,
-no external images. CSS animations + SMIL are fine.
+Datasheet aesthetic: transparent backgrounds that sit on GitHub's own page
+colour, GitHub's native font stacks, 1px hairlines, monochrome ink and a
+single signal-orange accent. Every figure is rendered twice (light + dark)
+and swapped with <picture> in the README.
 """
 from __future__ import annotations
 
 import json
-import math
 import os
 from html import escape as _escape
 from pathlib import Path
@@ -16,30 +16,16 @@ ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 GENERATED = ASSETS / "generated"
 
-# ── Design tokens ────────────────────────────────────────────────────────────
-C = {
-    "bg0": "#070A14",
-    "bg1": "#0B1020",
-    "bg2": "#111833",
-    "panel": "#0F152B",
-    "line": "#1E2A4A",
-    "line2": "#2A3866",
-    "text": "#E6EDF7",
-    "muted": "#8D9AC0",
-    "dim": "#5B6890",
-    "violet": "#A78BFA",
-    "indigo": "#6366F1",
-    "cyan": "#22D3EE",
-    "pink": "#F472B6",
-    "green": "#34D399",
-    "amber": "#FBBF24",
-    "orange": "#FB923C",
-    "red": "#F87171",
+THEMES = {
+    "dark": {"ink": "#E6EDF3", "muted": "#8B949E", "rule": "#30363D", "faint": "#21262D",
+             "cell": "#161B22", "accent": "#FF6B2C", "page": "#0D1117"},
+    "light": {"ink": "#1F2328", "muted": "#59636E", "rule": "#D0D7DE", "faint": "#EAEEF2",
+              "cell": "#EFF2F5", "accent": "#E4530F", "page": "#FFFFFF"},
 }
-ACCENTS = ["violet", "cyan", "pink", "green", "amber", "orange", "indigo"]
 
-SANS = "'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif"
-MONO = "'JetBrains Mono', 'Fira Code', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace"
+SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif"
+MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"
+W = 1000
 
 
 def esc(s) -> str:
@@ -53,26 +39,28 @@ def load_profile() -> dict:
 def write(path: Path, svg: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(svg.strip() + "\n", encoding="utf-8")
-    print(f"  wrote {path.relative_to(ROOT)}  ({len(svg):,} bytes)")
+    print(f"  wrote {path.relative_to(ROOT)}")
 
 
-def text_w(s: str, size: float, mono: bool = False, bold: bool = False) -> float:
-    """Rough text width estimate (no font metrics available server-side)."""
+def write_both(folder: Path, name: str, fn, *args) -> None:
+    for mode, t in THEMES.items():
+        write(folder / f"{name}-{mode}.svg", fn(t, *args))
+
+
+def mix(a: str, b: str, t: float) -> str:
+    pa = [int(a[i:i + 2], 16) for i in (1, 3, 5)]
+    pb = [int(b[i:i + 2], 16) for i in (1, 3, 5)]
+    return "#" + "".join(f"{round(x + (y - x) * t):02X}" for x, y in zip(pa, pb))
+
+
+def text_w(s: str, size: float, mono: bool = False, weight: int = 400) -> float:
     if mono:
-        return len(s) * size * 0.61
-    narrow = set("iljtf.,:;'|!I ()[]")
-    wide = set("mwMW@%&")
+        return len(s) * size * 0.602
+    narrow, wide = set("iljtfr.,:;'|!I ()[]·"), set("mwMW@%&")
     w = 0.0
     for ch in s:
-        if ch in narrow:
-            w += 0.32
-        elif ch in wide:
-            w += 0.86
-        elif ch.isupper() or ch.isdigit():
-            w += 0.64
-        else:
-            w += 0.54
-    return w * size * (1.06 if bold else 1.0)
+        w += 0.30 if ch in narrow else 0.84 if ch in wide else 0.63 if (ch.isupper() or ch.isdigit()) else 0.53
+    return w * size * (1.05 if weight >= 600 else 1.0)
 
 
 def wrap(s: str, size: float, max_w: float) -> list[str]:
@@ -84,94 +72,38 @@ def wrap(s: str, size: float, max_w: float) -> list[str]:
         else:
             lines.append(cur)
             cur = word
-    if cur:
-        lines.append(cur)
-    return lines
+    return lines + ([cur] if cur else [])
 
 
-def fmt_num(n: int | float | None) -> str:
-    if n is None:
-        return "—"
-    n = int(n)
-    if n >= 10_000:
-        return f"{n/1000:.1f}k".replace(".0k", "k")
-    return f"{n:,}"
+def fmt(n) -> str:
+    return "—" if n is None else f"{int(n):,}"
 
 
-# ── Reusable SVG fragments ──────────────────────────────────────────────────
-def svg_open(w: int, h: int, title: str, extra_css: str = "") -> str:
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="t">
-<title id="t">{esc(title)}</title>
+def svg_open(w: int, h: int, title: str, t: dict, css: str = "") -> str:
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(title)}">
+<title>{esc(title)}</title>
 <style>
-  .sans{{font-family:{SANS}}}
-  .mono{{font-family:{MONO}}}
-  .fade{{opacity:0;animation:fadeUp .8s cubic-bezier(.2,.7,.2,1) forwards}}
-  @keyframes fadeUp{{from{{opacity:0;transform:translateY(8px)}}to{{opacity:1;transform:none}}}}
-  @keyframes pulse{{0%,100%{{opacity:1}}50%{{opacity:.35}}}}
-  @keyframes blink{{0%,49%{{opacity:1}}50%,100%{{opacity:0}}}}
-  @media (prefers-reduced-motion: reduce){{*{{animation:none!important}} .fade{{opacity:1}}}}
-  {extra_css}
+  text{{font-family:{SANS};fill:{t['ink']}}}
+  .m{{font-family:{MONO};font-variant-numeric:tabular-nums}}
+  .mu{{fill:{t['muted']}}}
+  .ac{{fill:{t['accent']}}}
+  .cap{{font-family:{MONO};font-size:11.5px;letter-spacing:.12em;fill:{t['muted']}}}
+  .hl{{stroke:{t['rule']};stroke-width:1;shape-rendering:crispEdges}}
+  .ink{{stroke:{t['ink']};stroke-width:1;shape-rendering:crispEdges}}
+  .live{{animation:live 1.6s ease-in-out infinite}}
+  @keyframes live{{0%,100%{{opacity:1}}50%{{opacity:.25}}}}
+  @media (prefers-reduced-motion:reduce){{*{{animation:none!important}}}}
+  {css}
 </style>"""
 
 
-def grad_defs(uid: str = "g") -> str:
-    """Brand gradients: `{uid}-brand` (violet→cyan→pink), shimmer variant, card bg."""
-    return f"""
-<linearGradient id="{uid}-brand" x1="0" y1="0" x2="1" y2="0">
-  <stop offset="0" stop-color="{C['violet']}"/><stop offset=".5" stop-color="{C['cyan']}"/><stop offset="1" stop-color="{C['pink']}"/>
-</linearGradient>
-<linearGradient id="{uid}-card" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0" stop-color="{C['bg2']}"/><stop offset="1" stop-color="{C['bg0']}"/>
-</linearGradient>
-<linearGradient id="{uid}-edge" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0" stop-color="{C['violet']}" stop-opacity=".55"/>
-  <stop offset=".45" stop-color="{C['line']}" stop-opacity=".9"/>
-  <stop offset="1" stop-color="{C['cyan']}" stop-opacity=".45"/>
-</linearGradient>
-<pattern id="{uid}-dots" width="22" height="22" patternUnits="userSpaceOnUse">
-  <circle cx="1.2" cy="1.2" r="1.2" fill="#FFFFFF" fill-opacity=".05"/>
-</pattern>"""
-
-
-def card_frame(w: int, h: int, uid: str = "g", r: int = 18, dots: bool = True) -> str:
-    out = f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="{r}" fill="url(#{uid}-card)"/>'
-    if dots:
-        out += f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="{r}" fill="url(#{uid}-dots)"/>'
-    out += f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="{r}" fill="none" stroke="url(#{uid}-edge)" stroke-width="1.5"/>'
-    return out
-
-
-def chip(x: float, y: float, label: str, color: str = "violet", size: float = 13, h: int = 26, lead: float = 0) -> tuple[str, float]:
-    """Pill with tinted background; `lead` reserves room for an icon. Returns (svg, width)."""
-    col = C.get(color, color)
-    w = text_w(label, size, bold=True) + 24 + lead
-    svg = (
-        f'<g transform="translate({x:.1f},{y:.1f})">'
-        f'<rect width="{w:.1f}" height="{h}" rx="{h/2}" fill="{col}" fill-opacity=".12" stroke="{col}" stroke-opacity=".45"/>'
-        f'<text x="{(w+lead)/2:.1f}" y="{h/2+size*0.36:.1f}" text-anchor="middle" class="sans" font-size="{size}" font-weight="600" fill="{col}">{esc(label)}</text>'
-        f"</g>"
-    )
-    return svg, w
-
-
-def section_label(x: float, y: float, kicker: str, title: str, uid: str = "g") -> str:
-    return (
-        f'<text x="{x}" y="{y}" class="mono" font-size="13" letter-spacing="3" fill="{C["cyan"]}">{esc(kicker.upper())}</text>'
-        f'<text x="{x}" y="{y+30}" class="sans" font-size="24" font-weight="700" fill="{C["text"]}">{esc(title)}</text>'
-    )
-
-
-def ring(cx, cy, r, pct, color, stroke=9, delay=0.0, track=None, dur=1.6) -> str:
-    """Animated progress ring starting at 12 o'clock."""
-    circ = 2 * math.pi * r
-    target = circ * (1 - max(0, min(pct, 100)) / 100)
-    track = track or C["line"]
-    col = C.get(color, color)
-    return f"""<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{track}" stroke-width="{stroke}"/>
-<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{col}" stroke-width="{stroke}" stroke-linecap="round"
-  stroke-dasharray="{circ:.2f}" stroke-dashoffset="{circ:.2f}" transform="rotate(-90 {cx} {cy})">
-  <animate attributeName="stroke-dashoffset" from="{circ:.2f}" to="{target:.2f}" dur="{dur}s" begin="{delay}s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .7 .2 1"/>
-</circle>"""
+def header(t: dict, num: str, label: str, caption: str = "", w: int = W, y: int = 0) -> str:
+    """Datasheet section header: index + label left, caption right, ink rule under."""
+    return (f'<rect x="0" y="{y+5}" width="8" height="8" fill="{t["accent"]}"/>'
+            f'<text x="18" y="{y+13}" class="m" font-size="12" letter-spacing=".14em" font-weight="600">{esc(num)}</text>'
+            f'<text x="{18+text_w(num,12,True)+16:.0f}" y="{y+13}" class="m" font-size="12" letter-spacing=".14em">{esc(label.upper())}</text>'
+            f'<text x="{w}" y="{y+13}" text-anchor="end" class="cap">{esc(caption.upper())}</text>'
+            f'<line x1="0" y1="{y+24.5}" x2="{w}" y2="{y+24.5}" class="ink"/>')
 
 
 def env_token() -> str | None:

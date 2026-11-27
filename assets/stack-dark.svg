@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="274" viewBox="0 0 1000 274" role="img" aria-label="Stack: Languages: Python, Dart, TypeScript, Go, C++, C, JavaScript, Java, SQL; Backend: FastAPI, REST, SQLAlchemy, Supabase, Auth, Clean Architecture; Mobile &amp; Web: Flutter, React, Next.js, React Native; Data: PostgreSQL, MongoDB, SQLite, Data Engineering; Infra: Docker, CI/CD, Cloud, Git; Foundations: Algorithms, Data Structures, System Design, Competitive Programming">
+<title>Stack: Languages: Python, Dart, TypeScript, Go, C++, C, JavaScript, Java, SQL; Backend: FastAPI, REST, SQLAlchemy, Supabase, Auth, Clean Architecture; Mobile &amp; Web: Flutter, React, Next.js, React Native; Data: PostgreSQL, MongoDB, SQLite, Data Engineering; Infra: Docker, CI/CD, Cloud, Git; Foundations: Algorithms, Data Structures, System Design, Competitive Programming</title>
+<style>
+  text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#E6EDF3}
+  .m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-variant-numeric:tabular-nums}
+  .mu{fill:#8B949E}
+  .ac{fill:#FF6B2C}
+  .cap{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:11.5px;letter-spacing:.12em;fill:#8B949E}
+  .hl{stroke:#30363D;stroke-width:1;shape-rendering:crispEdges}
+  .ink{stroke:#E6EDF3;stroke-width:1;shape-rendering:crispEdges}
+  .live{animation:live 1.6s ease-in-out infinite}
+  @keyframes live{0%,100%{opacity:1}50%{opacity:.25}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  
+</style>
+<rect x="0" y="5" width="8" height="8" fill="#FF6B2C"/><text x="18" y="13" class="m" font-size="12" letter-spacing=".14em" font-weight="600">03</text><text x="48" y="13" class="m" font-size="12" letter-spacing=".14em">STACK</text><text x="1000" y="13" text-anchor="end" class="cap">BOLD = DAILY DRIVERS</text><line x1="0" y1="24.5" x2="1000" y2="24.5" class="ink"/>
+<text x="0" y="56" class="cap">LANGUAGES</text>
+<text x="190.0" y="56" font-size="14.5" font-weight="600">Python</text>
+<text x="247.4" y="56" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="262.4" y="56" font-size="14.5" font-weight="600">Dart</text>
+<text x="300.2" y="56" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="315.2" y="56" font-size="14.5" font-weight="600">TypeScript</text>
+<text x="399.5" y="56" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="414.5" y="56" font-size="14.5" class="mu">Go</text>
+<text x="442.3" y="56" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="457.3" y="56" font-size="14.5" class="mu">C++</text>
+<text x="492.8" y="56" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="507.8" y="56" font-size="14.5" class="mu">C</text>
+<text x="527.9" y="56" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="542.9" y="56" font-size="14.5" class="mu">JavaScript</text>
+<text x="623.7" y="56" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="638.7" y="56" font-size="14.5" class="mu">Java</text>
+<text x="681.9" y="56" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="696.9" y="56" font-size="14.5" class="mu">SQL</text>
+<line x1="0" y1="70.5" x2="1000" y2="70.5" class="hl"/>
+<text x="0" y="96" class="cap">BACKEND</text>
+<text x="190.0" y="96" font-size="14.5" font-weight="600">FastAPI</text>
+<text x="255.0" y="96" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="270.0" y="96" font-size="14.5" font-weight="600">REST</text>
+<text x="319.4" y="96" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="334.4" y="96" font-size="14.5" class="mu">SQLAlchemy</text>
+<text x="429.2" y="96" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="444.2" y="96" font-size="14.5" class="mu">Supabase</text>
+<text x="518.2" y="96" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="533.2" y="96" font-size="14.5" class="mu">Auth</text>
+<text x="573.0" y="96" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="588.0" y="96" font-size="14.5" class="mu">Clean Architecture</text>
+<line x1="0" y1="110.5" x2="1000" y2="110.5" class="hl"/>
+<text x="0" y="136" class="cap">MOBILE &amp; WEB</text>
+<text x="190.0" y="136" font-size="14.5" font-weight="600">Flutter</text>
+<text x="245.0" y="136" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="260.0" y="136" font-size="14.5" font-weight="600">React</text>
+<text x="309.4" y="136" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="324.4" y="136" font-size="14.5" class="mu">Next.js</text>
+<text x="380.6" y="136" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="395.6" y="136" font-size="14.5" class="mu">React Native</text>
+<line x1="0" y1="150.5" x2="1000" y2="150.5" class="hl"/>
+<text x="0" y="176" class="cap">DATA</text>
+<text x="190.0" y="176" font-size="14.5" font-weight="600">PostgreSQL</text>
+<text x="280.8" y="176" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="295.8" y="176" font-size="14.5" class="mu">MongoDB</text>
+<text x="368.0" y="176" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="383.0" y="176" font-size="14.5" class="mu">SQLite</text>
+<text x="437.8" y="176" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="452.8" y="176" font-size="14.5" class="mu">Data Engineering</text>
+<line x1="0" y1="190.5" x2="1000" y2="190.5" class="hl"/>
+<text x="0" y="216" class="cap">INFRA</text>
+<text x="190.0" y="216" font-size="14.5" font-weight="600">Docker</text>
+<text x="247.4" y="216" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="262.4" y="216" font-size="14.5" class="mu">CI/CD</text>
+<text x="312.9" y="216" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="327.9" y="216" font-size="14.5" class="mu">Cloud</text>
+<text x="375.4" y="216" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="390.4" y="216" font-size="14.5" class="mu">Git</text>
+<line x1="0" y1="230.5" x2="1000" y2="230.5" class="hl"/>
+<text x="0" y="256" class="cap">FOUNDATIONS</text>
+<text x="190.0" y="256" font-size="14.5" font-weight="600">Algorithms</text>
+<text x="273.9" y="256" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="288.9" y="256" font-size="14.5" font-weight="600">Data Structures</text>
+<text x="403.0" y="256" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="418.0" y="256" font-size="14.5" class="mu">System Design</text>
+<text x="526.3" y="256" font-size="14.5" class="mu" opacity=".5">/</text>
+<text x="541.3" y="256" font-size="14.5" class="mu">Competitive Programming</text>
+</svg>

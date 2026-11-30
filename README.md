@@ -15,13 +15,13 @@ Fullstack engineer in Kigali. I build with **Flutter** and **FastAPI**, and lead
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-2-dark.svg"><img src="assets/generated/project-2-light.svg" width="100%" alt="AfroChat AI: talk to AI characters, turn prompts into images."></picture>
 
+<a href="https://mostar.rw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-3-dark.svg"><img src="assets/generated/project-3-light.svg" width="100%" alt="Mostar Hotel: a boutique hotel in Kigali you can explore floor by floor in 3D."></picture></a>
+
 <p>
-<a href="https://github.com/Mikiyas6/Code2.codes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-3-dark.svg"><img src="assets/generated/project-3-light.svg" width="49%" alt="Code2.codes"></picture></a>
-<a href="https://github.com/Mikiyas6/Competitive-Prograrmming"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-4-dark.svg"><img src="assets/generated/project-4-light.svg" width="49%" alt="Competitive Programming"></picture></a>
-<a href="https://github.com/Mikiyas6/The-Wild-Oasis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-5-dark.svg"><img src="assets/generated/project-5-light.svg" width="49%" alt="The Wild Oasis"></picture></a>
-<a href="https://github.com/Mikiyas6/WorldWise"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-6-dark.svg"><img src="assets/generated/project-6-light.svg" width="49%" alt="WorldWise"></picture></a>
-<a href="https://github.com/Mikiyas6/AfriNectar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-7-dark.svg"><img src="assets/generated/project-7-light.svg" width="49%" alt="AfriNectar"></picture></a>
-<a href="https://github.com/Mikiyas6/Ethio-Supply-Chain"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-8-dark.svg"><img src="assets/generated/project-8-light.svg" width="49%" alt="Ethio Supply Chain"></picture></a>
+<a href="https://www.3space.rw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-4-dark.svg"><img src="assets/generated/project-4-light.svg" width="49%" alt="3Space: book a meeting room by the hour, pay with MoMo."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-5-dark.svg"><img src="assets/generated/project-5-light.svg" width="49%" alt="3Space Admin: bookings, rooms and payments for the front desk."></picture>
+<a href="https://github.com/Mikiyas6/Code2.codes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-6-dark.svg"><img src="assets/generated/project-6-light.svg" width="49%" alt="Code2.codes: learn algorithms on your phone."></picture></a>
+<a href="https://github.com/Mikiyas6/Competitive-Prograrmming"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-7-dark.svg"><img src="assets/generated/project-7-light.svg" width="49%" alt="Competitive Programming: 1,000+ problems solved."></picture></a>
 </p>
 
 <br/>

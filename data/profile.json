@@ -211,6 +211,67 @@
       ]
     },
     {
+      "name": "Mostar Hotel",
+      "featured": true,
+      "status": "LIVE · MOSTAR.RW",
+      "link": "https://mostar.rw",
+      "art": "building",
+      "tagline": "A boutique hotel in Kigali you can explore floor by floor in 3D.",
+      "facts": [
+        [
+          "ROLE",
+          "Fullstack · Ayo Software"
+        ],
+        [
+          "PLATFORM",
+          "Next.js 16 + three.js"
+        ],
+        [
+          "FEATURES",
+          "3D explorer · rooms · events"
+        ]
+      ],
+      "icons": [
+        "nextdotjs",
+        "react",
+        "typescript",
+        "threedotjs",
+        "cloudflare"
+      ],
+      "tags": []
+    },
+    {
+      "name": "3Space",
+      "status": "LIVE",
+      "link": "https://www.3space.rw",
+      "linklabel": "3SPACE.RW",
+      "art": "booking",
+      "tagline": "Book a meeting room by the hour, pay with MoMo.",
+      "icons": [
+        "nextdotjs",
+        "supabase",
+        "threedotjs"
+      ],
+      "tags": [
+        "MOMO"
+      ]
+    },
+    {
+      "name": "3Space Admin",
+      "status": "IN USE",
+      "linklabel": "FRONT DESK",
+      "art": "admin",
+      "tagline": "Bookings, rooms and payments for the front desk.",
+      "icons": [
+        "react",
+        "vite",
+        "supabase",
+        "reactquery",
+        "styledcomponents"
+      ],
+      "tags": []
+    },
+    {
       "name": "Code2.codes",
       "repo": "Code2.codes",
       "art": "lesson",
@@ -230,56 +291,6 @@
       "icons": [
         "python",
         "leetcode"
-      ],
-      "tags": []
-    },
-    {
-      "name": "The Wild Oasis",
-      "repo": "The-Wild-Oasis",
-      "art": "dashboard",
-      "tagline": "Run a hotel from one dashboard.",
-      "icons": [
-        "react",
-        "supabase",
-        "reactquery",
-        "styledcomponents"
-      ],
-      "tags": []
-    },
-    {
-      "name": "WorldWise",
-      "repo": "WorldWise",
-      "art": "map",
-      "tagline": "Every trip, pinned on a live map.",
-      "icons": [
-        "react",
-        "leaflet",
-        "reactrouter"
-      ],
-      "tags": []
-    },
-    {
-      "name": "AfriNectar",
-      "repo": "AfriNectar",
-      "art": "shop",
-      "tagline": "Flowers straight from local farmers.",
-      "icons": [
-        "react",
-        "redux",
-        "tailwindcss"
-      ],
-      "tags": []
-    },
-    {
-      "name": "Ethio Supply Chain",
-      "repo": "Ethio-Supply-Chain",
-      "art": "supply",
-      "tagline": "Ethiopian coffee and crafts, shipped worldwide.",
-      "icons": [
-        "react",
-        "redux",
-        "tailwindcss",
-        "vite"
       ],
       "tags": []
     }

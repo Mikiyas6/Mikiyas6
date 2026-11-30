@@ -394,8 +394,14 @@ def project_card(t, i, pr, live):
     out.append(f'<line x1="0" y1="{ah-.5}" x2="{Wc}" y2="{ah-.5}" class="hl"/>')
     out.append(f'<rect x=".5" y=".5" width="{Wc-1}" height="{H-1}" rx="6" fill="none" stroke="{t["rule"]}"/>')
     out.append(f'<text x="20" y="{ah+30}" font-size="18" font-weight="600" letter-spacing="-.01em">{esc(pr["name"])}</text>')
-    stat = f"★ {live['stars']}" if live is not None else ""
-    out.append(f'<text x="{Wc-20}" y="{ah+29}" text-anchor="end" class="cap">P.{i:02d}{"   " + stat if stat else ""}</text>')
+    if pr.get("status"):
+        label = pr.get("linklabel") or pr["status"]
+        lw = len(label) * 11.5 * .722
+        out.append(f'<rect x="{Wc-20-lw-14:.1f}" y="{ah+20}" width="7" height="7" fill="{t["accent"]}"/>'
+                   f'<text x="{Wc-20}" y="{ah+29}" text-anchor="end" class="cap ac">{esc(label)}</text>')
+    else:
+        stat = f"   ★ {live['stars']}" if live is not None else ""
+        out.append(f'<text x="{Wc-20}" y="{ah+29}" text-anchor="end" class="cap">P.{i:02d}{stat}</text>')
     out.append(f'<text x="20" y="{ah+52}" font-size="13.5" class="mu">{esc(pr["tagline"])}</text>')
     out.append(_tech_row(t, 20, H - 34, pr, 16))
     return "\n".join(out + ["</svg>"])

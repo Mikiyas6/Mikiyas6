@@ -169,98 +169,114 @@ def graph(t, x, y, w, h):
     return _g(t, "".join(b))
 
 
-def dashboard(t, x, y, w, h):
+def _iso(cx, cy, a, b):
+    return f"{cx-a:.1f},{cy:.1f} {cx:.1f},{cy-b:.1f} {cx+a:.1f},{cy:.1f} {cx:.1f},{cy+b:.1f}"
+
+
+def building(t, x, y, w, h):
+    """Isometric stack of floors with one highlighted level and an orbiting camera."""
+    ink, ac, soft, mu = t["ink"], t["accent"], _soft(t), t["muted"]
+    cx, base, A, B, gap = x + 250, y + 232, 116, 58, 32
+    levels = ["B1", "G", "L1", "L2", "L3"]
+    hot = 3
+    b = []
+    b.append(f'<path d="M{cx-212} {base-80} A212 74 0 0 1 {cx+212} {base-80}" stroke="{soft}" stroke-dasharray="3 6"/>')
+    for i, lv in enumerate(levels):
+        cy = base - i * gap
+        top = cy - gap
+        fl = f"{cx-A},{cy} {cx},{cy+B} {cx},{top+B} {cx-A},{top}"
+        fr = f"{cx},{cy+B} {cx+A},{cy} {cx+A},{top} {cx},{top+B}"
+        fill_l = mix(t["page"], ac, .22) if i == hot else t["page"]
+        fill_r = mix(t["page"], ac, .12) if i == hot else t["page"]
+        stroke = ac if i == hot else ink
+        b.append(f'<polygon points="{fl}" fill="{fill_l}" stroke="{stroke}"/>')
+        b.append(f'<polygon points="{fr}" fill="{fill_r}" stroke="{stroke}"/>')
+        for k in range(1, 6):
+            fx = cx - A + k * A / 6
+            fy = cy + k * B / 6
+            b.append(f'<line x1="{fx:.1f}" y1="{fy-10:.1f}" x2="{fx:.1f}" y2="{fy-gap+12:.1f}" stroke="{stroke if i == hot else soft}" stroke-width="2"/>')
+            gx = cx + k * A / 6
+            gy = cy + B - k * B / 6
+            b.append(f'<line x1="{gx:.1f}" y1="{gy-10:.1f}" x2="{gx:.1f}" y2="{gy-gap+12:.1f}" stroke="{stroke if i == hot else soft}" stroke-width="2"/>')
+        lx = cx + A + 40
+        ly = cy - gap / 2 + 4
+        b.append(f'<line x1="{cx+A+6}" y1="{cy-gap/2:.1f}" x2="{lx-8}" y2="{cy-gap/2:.1f}" stroke="{ac if i == hot else soft}" stroke-width="1"/>')
+        label = f"{lv} · ROOMS" if i == hot else lv
+        b.append(f'<text x="{lx}" y="{ly:.1f}" class="cap{" ac" if i == hot else ""}" stroke="none">{label}</text>')
+    roof = base - len(levels) * gap
+    b.append(f'<polygon points="{_iso(cx, roof, A, B)}" fill="{t["page"]}"/>')
+    b.append(f'<polygon points="{_iso(cx, roof, A*.45, B*.45)}" fill="{soft}" stroke="none"/>')
+    b.append(f'<path d="M{cx-212} {base-80} A212 74 0 0 0 {cx+212} {base-80}" stroke="{mu}" stroke-dasharray="3 6"/>')
+    camx, camy = cx - 150, base - 80 + 52
+    b.append(f'<rect x="{camx-10}" y="{camy-7}" width="20" height="14" rx="3" fill="{ac}" stroke="{ac}"/>'
+             f'<path d="M{camx+10} {camy-3} l7 -4 v14 l-7 -4z" fill="{ac}" stroke="{ac}"/>')
+    b.append(f'<line x1="{camx+8}" y1="{camy-8}" x2="{cx-30}" y2="{base-3*gap-gap/2}" stroke="{ac}" stroke-width="1" stroke-dasharray="2 4"/>')
+    return _g(t, "".join(b))
+
+
+def booking(t, x, y, w, h):
+    """Date grid + hourly slots, one picked."""
     ink, ac, soft = t["ink"], t["accent"], _soft(t)
-    bx, by, bw = x + 50, y + 22, 395
+    b = []
+    gx, gy, cs = x + 40, y + 34, 26
+    b.append(bar(gx, gy - 12, 70, ink, 3) + f'<path d="M{gx+170} {gy-16} l-4 4 l4 4 M{gx+182} {gy-16} l4 4 l-4 4"/>')
+    for r in range(5):
+        for c in range(7):
+            n = r * 7 + c
+            cx, cy = gx + c * cs + 8, gy + 12 + r * 24
+            if n < 2 or n > 31:
+                continue
+            past = n < 9
+            picked = n == 17
+            full = n in (12, 23)
+            if picked:
+                b.append(f'<circle cx="{cx}" cy="{cy}" r="10" fill="{ac}" stroke="{ac}"/>')
+            else:
+                b.append(f'<circle cx="{cx}" cy="{cy}" r="2.4" fill="{soft if (past or full) else ink}" stroke="none"/>')
+                if full:
+                    b.append(f'<line x1="{cx-6}" y1="{cy+6}" x2="{cx+6}" y2="{cy-6}" stroke="{soft}" stroke-width="1"/>')
+    sx = x + 290
+    b.append(f'<line x1="{sx-26}" y1="{y+20}" x2="{sx-26}" y2="{y+160}" stroke="{soft}" stroke-width="1"/>')
+    for k, (slot, state) in enumerate((("09:00", "taken"), ("10:00", "free"), ("11:00", "pick"), ("12:00", "free"), ("13:00", "taken"))):
+        yy = y + 22 + k * 28
+        if state == "pick":
+            b.append(f'<rect x="{sx}" y="{yy}" width="160" height="22" rx="11" fill="{ac}" stroke="{ac}"/>')
+        else:
+            b.append(f'<rect x="{sx}" y="{yy}" width="160" height="22" rx="11" stroke="{soft if state == "taken" else ink}"/>')
+        fill = t["page"] if state == "pick" else (t["muted"] if state == "taken" else ink)
+        deco = ' text-decoration="line-through"' if state == "taken" else ""
+        b.append(f'<text x="{sx+16}" y="{yy+15}" class="m" font-size="11" fill="{fill}" stroke="none"{deco}>{slot}</text>')
+        tag = "BOOKED" if state == "taken" else ("1 HR" if state == "pick" else "")
+        b.append(f'<text x="{sx+144}" y="{yy+15}" text-anchor="end" class="m" font-size="10" fill="{fill}" stroke="none">{tag}</text>')
+    return _g(t, "".join(b))
+
+
+def admin(t, x, y, w, h):
+    """Front-desk dashboard: occupancy trace + bookings table with status pills."""
+    ink, ac, soft = t["ink"], t["accent"], _soft(t)
+    bx, by, bw = x + 40, y + 22, 415
     b = [browser(t, bx, by, bw, 200)]
-    for i in range(3):
-        kx = bx + 14 + i * 92
-        b.append(f'<rect x="{kx}" y="{by+32}" width="82" height="36" rx="4" stroke="{soft}"/>')
-        b.append(bar(kx + 10, by + 44, 30, soft, 3) + bar(kx + 10, by + 56, 50 - i * 8, ac if i == 0 else ink, 4))
-    heights = [28, 44, 36, 58, 40, 66, 52, 74, 48, 60]
-    base = by + 150
-    for i, hh in enumerate(heights):
-        b.append(f'<rect x="{bx+16+i*26}" y="{base-hh}" width="14" height="{hh}" fill="{ac if i == 7 else soft}" stroke="none"/>')
-    b.append(f'<line x1="{bx+12}" y1="{base}" x2="{bx+278}" y2="{base}"/>')
-    cx, cy, r = bx + 336, by + 104, 32
-    circ = 2 * math.pi * r
-    b.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" stroke="{soft}" stroke-width="10"/>')
-    b.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" stroke="{ink}" stroke-width="10" stroke-linecap="butt" stroke-dasharray="{circ*.64:.1f} {circ:.1f}" transform="rotate(-90 {cx} {cy})"/>')
+    b.append(f'<line x1="{bx+70}" y1="{by+20}" x2="{bx+70}" y2="{by+200}" stroke="{soft}"/>')
+    for k in range(5):
+        b.append(bar(bx + 14, by + 38 + k * 18, [40, 32, 44, 28, 36][k], ac if k == 1 else soft, 3))
+    pts = [30, 44, 38, 58, 52, 70, 64, 46]
+    d = f"M{bx+86} {by+78}"
+    for i, v in enumerate(pts):
+        d += f" V{by+78-v*.6:.1f} H{bx+86+(i+1)*40}"
+    b.append(f'<path d="{d}" stroke="{ink}" stroke-width="1.5"/>')
+    b.append(f'<line x1="{bx+86}" y1="{by+78.5}" x2="{bx+bw-12}" y2="{by+78.5}" stroke="{soft}" stroke-width="1"/>')
+    rows = [("BOOKED", False), ("IN USE", True), ("DONE", False)]
+    for k, (st, hot) in enumerate(rows):
+        yy = by + 98 + k * 26
+        b.append(bar(bx + 86, yy + 9, 80, ink, 3) + bar(bx + 180, yy + 9, 54, soft, 3))
+        if hot:
+            b.append(f'<rect x="{bx+254}" y="{yy}" width="70" height="18" rx="9" fill="{ac}" stroke="{ac}"/>')
+        else:
+            b.append(f'<rect x="{bx+254}" y="{yy}" width="70" height="18" rx="9" stroke="{ink}" stroke-width="1"/>')
+        b.append(f'<text x="{bx+289}" y="{yy+13}" text-anchor="middle" class="m" font-size="9.5" fill="{t["page"] if hot else ink}" stroke="none">{st}</text>')
+        b.append(bar(bx + 340, yy + 9, 48, soft, 3))
     return _g(t, "".join(b))
 
 
-def _pin(cx, cy, fill, stroke):
-    return (f'<path d="M{cx} {cy} c-6 -8 -10 -12 -10 -18 a10 10 0 0 1 20 0 c0 6 -4 10 -10 18z" fill="{fill}" stroke="{stroke}"/>'
-            f'<circle cx="{cx}" cy="{cy-18}" r="3.2" fill="none" stroke="{stroke if fill=="none" else "#fff"}"/>')
-
-
-def map_(t, x, y, w, h):
-    ac, soft = t["accent"], _soft(t)
-    b = []
-    for k in range(6):
-        d = f"M{x+30} {y+30+k*24}"
-        for i in range(1, 9):
-            d += f" Q{x+30+i*54-27} {y+30+k*24+(12 if (i+k)%2 else -12)} {x+30+i*54} {y+30+k*24}"
-        b.append(f'<path d="{d}" stroke="{soft}" stroke-width="1"/>')
-    pins = [(90, 120), (190, 70), (300, 110), (410, 58)]
-    route = f"M{x+pins[0][0]} {y+pins[0][1]}" + "".join(f" L{x+px} {y+py}" for px, py in pins[1:])
-    b.append(f'<path d="{route}" stroke-dasharray="5 6"/>')
-    for i, (px, py) in enumerate(pins):
-        last = i == len(pins) - 1
-        b.append(_pin(x + px, y + py, t["accent"] if last else t["page"], t["accent"] if last else t["ink"]))
-    b.append(f'<line x1="{x+30}" y1="{y+156}" x2="{x+110}" y2="{y+156}"/><line x1="{x+30}" y1="{y+151}" x2="{x+30}" y2="{y+161}"/><line x1="{x+110}" y1="{y+151}" x2="{x+110}" y2="{y+161}"/>')
-    b.append(f'<text x="{x+120}" y="{y+160}" class="cap" style="font-size:10px" stroke="none">500 KM</text>')
-    return _g(t, "".join(b))
-
-
-def _flower(cx, cy, r, center_fill, stroke):
-    petals = "".join(f'<circle cx="{cx + r*math.cos(a):.1f}" cy="{cy + r*math.sin(a):.1f}" r="{r*.62:.1f}" fill="none" stroke="{stroke}"/>'
-                     for a in (-math.pi/2 + i*2*math.pi/5 for i in range(5)))
-    return petals + f'<circle cx="{cx}" cy="{cy}" r="{r*.5:.1f}" fill="{center_fill}" stroke="{stroke}"/>'
-
-
-def shop(t, x, y, w, h):
-    ink, ac, soft = t["ink"], t["accent"], _soft(t)
-    b = []
-    for i in range(3):
-        tx = x + 36 + i * 116
-        b.append(f'<rect x="{tx}" y="{y+22}" width="100" height="126" rx="6" fill="{t["page"]}"/>')
-        b.append(f'<rect x="{tx}" y="{y+22}" width="100" height="74" rx="6" fill="{soft}" stroke="none"/>')
-        b.append(_flower(tx + 50, y + 58, 14, ac if i == 1 else t["page"], ink))
-        b.append(f'<path d="M{tx+50} {y+72} v18" />')
-        b.append(bar(tx + 12, y + 112, 56, ink, 3) + bar(tx + 12, y + 128, 32, soft, 3))
-    cx, cy = x + 410, y + 70
-    b.append(f'<path d="M{cx} {cy} h10 l8 34 h36 l7 -24 h-46"/>')
-    b.append(f'<circle cx="{cx+22}" cy="{cy+44}" r="4"/><circle cx="{cx+48}" cy="{cy+44}" r="4"/>')
-    b.append(f'<circle cx="{cx+58}" cy="{cy-4}" r="10" fill="{ac}" stroke="{ac}"/>'
-             f'<text x="{cx+58}" y="{cy}" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="{t["page"]}" stroke="none">2</text>')
-    return _g(t, "".join(b))
-
-
-def supply(t, x, y, w, h):
-    ink, ac, soft = t["ink"], t["accent"], _soft(t)
-    b = []
-    yy = y + 82
-    sx = [x + 80, x + 248, x + 416]
-    b.append(f'<path d="M{sx[0]+34} {yy} H{sx[2]-36}" stroke-dasharray="4 6" stroke="{soft}"/>')
-    # farm: coffee bean
-    b.append(f'<circle cx="{sx[0]}" cy="{yy}" r="32" fill="{t["page"]}"/>')
-    b.append(f'<ellipse cx="{sx[0]}" cy="{yy}" rx="11" ry="16" transform="rotate(30 {sx[0]} {yy})"/>'
-             f'<path d="M{sx[0]-6} {yy-12} q10 12 0 24" transform="rotate(30 {sx[0]} {yy})"/>')
-    # hub: box
-    hx = sx[1]
-    b.append(f'<circle cx="{hx}" cy="{yy}" r="32" fill="{t["page"]}"/>')
-    b.append(f'<path d="M{hx-14} {yy-7} l14 -7 l14 7 v16 l-14 7 l-14 -7z M{hx-14} {yy-7} l14 7 l14 -7 M{hx} {yy} v16"/>')
-    # world: globe
-    gx = sx[2]
-    b.append(f'<circle cx="{gx}" cy="{yy}" r="32" fill="{t["page"]}"/>')
-    b.append(f'<circle cx="{gx}" cy="{yy}" r="16"/><ellipse cx="{gx}" cy="{yy}" rx="7" ry="16"/><line x1="{gx-16}" y1="{yy}" x2="{gx+16}" y2="{yy}"/>')
-    for i, px in enumerate((x + 150, x + 180, x + 318, x + 346)):
-        b.append(f'<rect x="{px-6}" y="{yy-6}" width="12" height="12" rx="2" fill="{ac if i == 2 else t["page"]}" stroke="{ac if i == 2 else ink}"/>')
-    for px, label in zip(sx, ("FARM", "HUB", "WORLD")):
-        b.append(f'<text x="{px}" y="{yy+56}" text-anchor="middle" class="cap" style="font-size:10px" stroke="none">{label}</text>')
-    return _g(t, "".join(b))
-
-
-ART = {"rateat": rateat, "chat": chat, "lesson": lesson, "graph": graph, "dashboard": dashboard,
-       "map": map_, "shop": shop, "supply": supply}
+ART = {"rateat": rateat, "chat": chat, "building": building, "booking": booking, "admin": admin,
+       "lesson": lesson, "graph": graph}

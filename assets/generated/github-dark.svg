@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-label="GitHub: 205 contributions in the last year, longest streak 105 days, languages Python 34%, Jupyter Notebook 26%, JavaScript 21%, CSS 7%, Dart 6%, HTML 6%, Other 0%">
-<title>GitHub: 205 contributions in the last year, longest streak 105 days, languages Python 34%, Jupyter Notebook 26%, JavaScript 21%, CSS 7%, Dart 6%, HTML 6%, Other 0%</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-label="GitHub: 208 contributions in the last year, longest streak 105 days, languages Python 34%, Jupyter Notebook 26%, JavaScript 21%, CSS 7%, Dart 6%, HTML 6%, Other 0%">
+<title>GitHub: 208 contributions in the last year, longest streak 105 days, languages Python 34%, Jupyter Notebook 26%, JavaScript 21%, CSS 7%, Dart 6%, HTML 6%, Other 0%</title>
 <style>
   text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#E6EDF3}
   .m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-variant-numeric:tabular-nums}
@@ -13,11 +13,11 @@
   @media (prefers-reduced-motion:reduce){*{animation:none!important}}
   
 </style>
-<rect x="0" y="5" width="8" height="8" fill="#FF6B2C"/><text x="18" y="13" class="m" font-size="12" letter-spacing=".14em" font-weight="600">05</text><text x="48" y="13" class="m" font-size="12" letter-spacing=".14em">GITHUB</text><text x="1000" y="13" text-anchor="end" class="cap">UPDATED 29 NOV 2026</text><line x1="0" y1="24.5" x2="1000" y2="24.5" class="ink"/>
-<text x="0.0" y="84" class="m" font-size="34" font-weight="600" letter-spacing="-.02em">205<tspan class="ac" font-size="22"></tspan></text>
+<rect x="0" y="5" width="8" height="8" fill="#FF6B2C"/><text x="18" y="13" class="m" font-size="12" letter-spacing=".14em" font-weight="600">05</text><text x="48" y="13" class="m" font-size="12" letter-spacing=".14em">GITHUB</text><text x="1000" y="13" text-anchor="end" class="cap">UPDATED 30 NOV 2026</text><line x1="0" y1="24.5" x2="1000" y2="24.5" class="ink"/>
+<text x="0.0" y="84" class="m" font-size="34" font-weight="600" letter-spacing="-.02em">208<tspan class="ac" font-size="22"></tspan></text>
 <text x="0.0" y="108" font-size="12.5" class="mu">Contributions, 12 mo</text>
 <line x1="200.0" y1="44" x2="200.0" y2="118" class="hl"/>
-<text x="218.0" y="84" class="m" font-size="34" font-weight="600" letter-spacing="-.02em">195<tspan class="ac" font-size="22"></tspan></text>
+<text x="218.0" y="84" class="m" font-size="34" font-weight="600" letter-spacing="-.02em">198<tspan class="ac" font-size="22"></tspan></text>
 <text x="218.0" y="108" font-size="12.5" class="mu">Commits, 12 mo</text>
 <line x1="400.0" y1="44" x2="400.0" y2="118" class="hl"/>
 <text x="418.0" y="84" class="m" font-size="34" font-weight="600" letter-spacing="-.02em">7<tspan class="ac" font-size="22"></tspan></text>
@@ -372,7 +372,7 @@
 <rect x="890" y="250" width="15" height="15" rx="2" fill="#FF6B2C"><title>6 on 2026-11-27</title></rect>
 <rect x="890" y="268" width="15" height="15" rx="2" fill="#161B22"><title>0 on 2026-11-28</title></rect>
 <rect x="908" y="160" width="15" height="15" rx="2" fill="#613525"><title>1 on 2026-11-29</title></rect>
-<rect x="908" y="178" width="15" height="15" rx="2" fill="#161B22"><title>0 on 2026-11-30</title></rect>
+<rect x="908" y="178" width="15" height="15" rx="2" fill="#CC592A"><title>3 on 2026-11-30</title></rect>
 <rect x="908" y="196" width="15" height="15" rx="2" fill="#161B22"><title>0 on 2026-12-01</title></rect>
 <rect x="908" y="214" width="15" height="15" rx="2" fill="#161B22"><title>0 on 2026-12-02</title></rect>
 <rect x="908" y="232" width="15" height="15" rx="2" fill="#161B22"><title>0 on 2026-12-03</title></rect>
@@ -408,7 +408,7 @@
 <text x="0" y="189" class="cap">MON</text>
 <text x="0" y="225" class="cap">WED</text>
 <text x="0" y="261" class="cap">FRI</text>
-<text x="44" y="308" font-size="12.5" class="mu">67 active days · current streak 0d · longest 105d</text>
+<text x="44" y="308" font-size="12.5" class="mu">68 active days · current streak 0d · longest 105d</text>
 <text x="852" y="308" text-anchor="end" class="cap">LESS</text>
 <rect x="862" y="296" width="15" height="15" rx="2" fill="#161B22"/>
 <rect x="880" y="296" width="15" height="15" rx="2" fill="#613525"/>

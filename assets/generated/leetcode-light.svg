@@ -15,7 +15,7 @@
 </style>
 <rect x="0" y="5" width="8" height="8" fill="#E4530F"/><text x="18" y="13" class="m" font-size="12" letter-spacing=".14em" font-weight="600">06</text><text x="48" y="13" class="m" font-size="12" letter-spacing=".14em">PROBLEM SOLVING</text><text x="1000" y="13" text-anchor="end" class="cap">LEETCODE.COM/MIKITEDI9</text><line x1="0" y1="24.5" x2="1000" y2="24.5" class="ink"/>
 <text x="-3" y="114" class="m" font-size="68" font-weight="600" letter-spacing="-.04em">1,033</text>
-<text x="0" y="142" font-size="13.5" font-weight="600">problems solved <tspan class="mu" font-weight="400">of 4,129</tspan></text>
+<text x="0" y="142" font-size="13.5" font-weight="600">problems solved <tspan class="mu" font-weight="400">of 4,133</tspan></text>
 <text x="0" y="164" font-size="12.5" class="mu">Global rank <tspan class="m" fill="#1F2328">#32,811</tspan>  ·  <tspan class="m" fill="#1F2328">23</tspan> badges  ·  top 1% (A2SV)</text>
 <line x1="400.5" y1="44" x2="400.5" y2="172" class="hl"/>
 <text x="432" y="70" class="cap">EASY</text>
@@ -24,10 +24,10 @@
 <text x="1000" y="70" text-anchor="end" class="m" font-size="12.5">255<tspan class="mu"> / 978</tspan></text>
 <text x="432" y="108" class="cap">MEDIUM</text>
 <rect x="520" y="100" width="340" height="8" fill="#EAEEF2"/>
-<rect x="520" y="100" width="102.2" height="8" fill="#1F2328"/>
-<text x="1000" y="108" text-anchor="end" class="m" font-size="12.5">648<tspan class="mu"> / 2155</tspan></text>
+<rect x="520" y="100" width="102.1" height="8" fill="#1F2328"/>
+<text x="1000" y="108" text-anchor="end" class="m" font-size="12.5">648<tspan class="mu"> / 2158</tspan></text>
 <text x="432" y="146" class="cap">HARD</text>
 <rect x="520" y="138" width="340" height="8" fill="#EAEEF2"/>
-<rect x="520" y="138" width="44.4" height="8" fill="#E4530F"/>
-<text x="1000" y="146" text-anchor="end" class="m" font-size="12.5">130<tspan class="mu"> / 996</tspan></text>
+<rect x="520" y="138" width="44.3" height="8" fill="#E4530F"/>
+<text x="1000" y="146" text-anchor="end" class="m" font-size="12.5">130<tspan class="mu"> / 997</tspan></text>
 </svg>

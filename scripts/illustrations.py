@@ -278,5 +278,67 @@ def admin(t, x, y, w, h):
     return _g(t, "".join(b))
 
 
+def ride(t, x, y, w, h):
+    """Ops map: street grid, one live trip in orange, trip list with an SOS row."""
+    ink, ac, soft, page = t["ink"], t["accent"], _soft(t), t["page"]
+    b = []
+    mx, my = x + 30, y + 18
+    for yy in (40, 78, 118, 150):
+        b.append(f'<line x1="{mx}" y1="{y+yy}" x2="{mx+275}" y2="{y+yy}" stroke="{soft}" stroke-width="4"/>')
+    for xx in (60, 120, 190, 260):
+        b.append(f'<line x1="{x+xx}" y1="{my}" x2="{x+xx}" y2="{y+170}" stroke="{soft}" stroke-width="4"/>')
+    b.append(f'<line x1="{mx}" y1="{y+168}" x2="{mx+270}" y2="{my+4}" stroke="{soft}" stroke-width="5"/>')
+    b.append(f'<path d="M{x+60} {y+150} V{y+78} H{x+190} V{y+40} H{x+252}" stroke="{ac}" stroke-width="3"/>')
+    b.append(f'<circle cx="{x+60}" cy="{y+150}" r="6" fill="{page}" stroke="{ac}" stroke-width="2.5"/>')
+    px, py = x + 260, y + 40
+    b.append(f'<path d="M{px} {py+2} c-9 -11 -10 -14 -10 -18 a10 10 0 0 1 20 0 c0 4 -1 7 -10 18z" fill="{ac}" stroke="{ac}"/>'
+             f'<circle cx="{px}" cy="{py-16}" r="3.2" fill="{page}" stroke="none"/>')
+    b.append(f'<circle cx="{x+140}" cy="{y+78}" r="11" stroke="{ac}" stroke-width="1"/>'
+             f'<circle cx="{x+140}" cy="{y+78}" r="5" fill="{ac}" stroke="{ac}"/>')
+    for dx, dy in ((190, 118), (262, 150), (96, 40), (232, 78), (120, 128)):
+        b.append(f'<circle cx="{x+dx}" cy="{y+dy}" r="3.2" fill="{ink}" stroke="none"/>')
+    sx, sy, sw = x + 322, y + 18, 146
+    b.append(f'<rect x="{sx}" y="{sy}" width="{sw}" height="146" rx="6" fill="{page}"/>')
+    b.append(bar(sx + 14, sy + 20, 54, ink, 3) + f'<line x1="{sx}" y1="{sy+34}" x2="{sx+sw}" y2="{sy+34}" stroke="{soft}" stroke-width="1"/>')
+    rows = [("ON TRIP", "live"), ("SOS", "sos"), ("WAITING", ""), ("DONE", "")]
+    for k, (st, kind) in enumerate(rows):
+        yy = sy + 46 + k * 24
+        dot = ac if kind == "live" else (soft if kind == "" else ink)
+        b.append(f'<circle cx="{sx+18}" cy="{yy+8}" r="3.5" fill="{dot}" stroke="none"/>')
+        b.append(bar(sx + 30, yy + 8, 38, ink if kind else soft, 3))
+        pw = 58
+        if kind == "sos":
+            b.append(f'<rect x="{sx+sw-pw-12}" y="{yy}" width="{pw}" height="16" rx="8" fill="{ink}" stroke="{ink}"/>')
+        else:
+            b.append(f'<rect x="{sx+sw-pw-12}" y="{yy}" width="{pw}" height="16" rx="8" stroke="{ink if kind else soft}" stroke-width="1"/>')
+        fill = page if kind == "sos" else (ink if kind else t["muted"])
+        b.append(f'<text x="{sx+sw-pw/2-12}" y="{yy+11.5}" text-anchor="middle" class="m" font-size="8.5" style="fill:{fill}" stroke="none">{st}</text>')
+    return _g(t, "".join(b))
+
+
+def studio(t, x, y, w, h):
+    """Landing page: headline, the app "herd" marquee, a tilted 3D phone on an orbit."""
+    ink, ac, soft, page = t["ink"], t["accent"], _soft(t), t["page"]
+    bx, by, bw = x + 30, y + 16, w - 60
+    b = [browser(t, bx, by, bw, 190)]
+    b.append(bar(bx + 24, by + 48, 150, ink, 7) + bar(bx + 24, by + 66, 112, ink, 7) + bar(bx + 24, by + 84, 132, soft, 3))
+    b.append(f'<rect x="{bx+24}" y="{by+98}" width="84" height="20" rx="10" fill="{ac}" stroke="{ac}"/>'
+             f'<text x="{bx+66}" y="{by+111.5}" text-anchor="middle" class="m" font-size="8.5" fill="{page}" stroke="none">EARLY ACCESS</text>')
+    for k in range(6):
+        b.append(f'<rect x="{bx+24+k*30}" y="{by+132}" width="20" height="20" rx="5" fill="{soft if k != 2 else page}" stroke="{soft if k != 2 else ink}" stroke-width="1"/>')
+    cx, cy = bx + bw - 105, by + 88
+    b.append(f'<ellipse cx="{cx}" cy="{cy+8}" rx="88" ry="26" transform="rotate(-10 {cx} {cy+8})" stroke="{ink}" stroke-width="1" stroke-dasharray="2 5"/>')
+    ph = [f'<rect x="-34" y="-62" width="68" height="124" rx="12" fill="{page}" stroke="{ink}" stroke-width="1.5"/>',
+          f'<line x1="-10" y1="-53" x2="10" y2="-53" stroke="{ink}" stroke-width="3"/>']
+    for r in range(3):
+        for c in range(3):
+            hot = (r, c) == (1, 1)
+            ph.append(f'<rect x="{-25+c*18}" y="{-38+r*18}" width="13" height="13" rx="3.5" fill="{ac if hot else soft}" stroke="none"/>')
+    ph.append(bar(-24, 28, 48, soft, 3) + bar(-24, 38, 30, soft, 3))
+    b.append(f'<g transform="translate({cx} {cy}) rotate(12) skewY(-6)">{"".join(ph)}</g>')
+    b.append(f'<circle cx="{cx+86}" cy="{cy-8}" r="4" fill="{ac}" stroke="{ac}"/>')
+    return _g(t, "".join(b))
+
+
 ART = {"rateat": rateat, "chat": chat, "building": building, "booking": booking, "admin": admin,
-       "lesson": lesson, "graph": graph}
+       "lesson": lesson, "graph": graph, "ride": ride, "studio": studio}

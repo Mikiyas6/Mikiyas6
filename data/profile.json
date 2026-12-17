@@ -220,7 +220,7 @@
       "facts": [
         [
           "ROLE",
-          "Fullstack · Ayo Software"
+          "Fullstack · AyoTech"
         ],
         [
           "PLATFORM",
@@ -236,6 +236,39 @@
         "react",
         "typescript",
         "threedotjs",
+        "cloudflare"
+      ],
+      "tags": []
+    },
+    {
+      "name": "2-End Ops",
+      "status": "IN BUILD",
+      "link": "https://2-end.com",
+      "art": "ride",
+      "tagline": "Control room for Kigali rides: live map, trips, drivers, SOS.",
+      "icons": [
+        "react",
+        "typescript",
+        "redux",
+        "leaflet",
+        "vite",
+        "cloudflare"
+      ],
+      "tags": []
+    },
+    {
+      "name": "AYOtech",
+      "status": "LIVE",
+      "link": "https://ayotech.rw",
+      "linklabel": "AYOTECH.RW",
+      "art": "studio",
+      "tagline": "Home of an AI product studio, with a 3D phone hero.",
+      "icons": [
+        "nextdotjs",
+        "react",
+        "threedotjs",
+        "tailwindcss",
+        "framer",
         "cloudflare"
       ],
       "tags": []

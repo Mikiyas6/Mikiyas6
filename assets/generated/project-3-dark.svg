@@ -23,7 +23,7 @@
 <text x="28" y="122" font-size="15" class="mu">A boutique hotel in Kigali you can explore floor by</text>
 <text x="28" y="143" font-size="15" class="mu">floor in 3D.</text>
 <line x1="28" y1="158.5" x2="372" y2="158.5" class="hl"/>
-<text x="28" y="176" class="cap">ROLE</text><text x="120" y="176" font-size="13">Fullstack · Ayo Software</text>
+<text x="28" y="176" class="cap">ROLE</text><text x="120" y="176" font-size="13">Fullstack · AyoTech</text>
 <line x1="28" y1="184.5" x2="372" y2="184.5" class="hl"/>
 <text x="28" y="202" class="cap">PLATFORM</text><text x="120" y="202" font-size="13">Next.js 16 + three.js</text>
 <line x1="28" y1="210.5" x2="372" y2="210.5" class="hl"/>

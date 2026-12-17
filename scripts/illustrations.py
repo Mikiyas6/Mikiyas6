@@ -340,5 +340,64 @@ def studio(t, x, y, w, h):
     return _g(t, "".join(b))
 
 
+def riders(t, x, y, w, h):
+    """Rider phone (map, route, services) and driver phone (request, PIN, GO) joined by the live API."""
+    ink, ac, soft, page, mu = t["ink"], t["accent"], _soft(t), t["page"], t["muted"]
+    b = []
+    px, dx, py = x + 50, x + 400, y + 30
+    for lx, lab in ((px, "RIDER"), (dx, "DRIVER")):
+        b.append(f'<text x="{lx+2}" y="{py-10}" class="cap" style="font-size:10px" stroke="none">{lab}</text>')
+    # rider
+    b.append(phone(t, px, py, 150, 300))
+    for yy in (52, 92, 132):
+        b.append(f'<line x1="{px+8}" y1="{py+yy}" x2="{px+142}" y2="{py+yy}" stroke="{soft}" stroke-width="3"/>')
+    for xx in (34, 80, 118):
+        b.append(f'<line x1="{px+xx}" y1="{py+24}" x2="{px+xx}" y2="{py+166}" stroke="{soft}" stroke-width="3"/>')
+    b.append(f'<path d="M{px+34} {py+150} V{py+92} H{px+80} V{py+52} H{px+112}" stroke="{ac}" stroke-width="3"/>')
+    b.append(f'<circle cx="{px+34}" cy="{py+150}" r="5" fill="{page}" stroke="{ac}" stroke-width="2.5"/>')
+    qx, qy = px + 118, py + 52
+    b.append(f'<path d="M{qx} {qy+2} c-8 -10 -9 -12 -9 -16 a9 9 0 0 1 18 0 c0 4 -1 6 -9 16z" fill="{ac}" stroke="{ac}"/>'
+             f'<circle cx="{qx}" cy="{qy-14}" r="3" fill="{page}" stroke="none"/>')
+    for cx_, cy_ in ((px+58, py+132), (px+118, py+112), (px+80, py+70)):
+        b.append(f'<circle cx="{cx_}" cy="{cy_}" r="3" fill="{ink}" stroke="none"/>')
+    b.append(f'<line x1="{px}" y1="{py+172}" x2="{px+150}" y2="{py+172}"/>')
+    b.append(f'<rect x="{px+12}" y="{py+184}" width="126" height="24" rx="12"/>' + bar(px + 26, py + 196, 52, soft, 3))
+    for r in range(2):
+        for c in range(3):
+            hot = (r, c) == (0, 0)
+            b.append(f'<rect x="{px+14+c*42}" y="{py+220+r*34}" width="36" height="26" rx="6" '
+                     f'fill="{ac if hot else page}" stroke="{ac if hot else soft}" stroke-width="1"/>')
+    # driver
+    b.append(phone(t, dx, py, 150, 300))
+    b.append(f'<rect x="{dx+12}" y="{py+28}" width="126" height="118" rx="10"/>')
+    rx_, ry_ = dx + 38, py + 56
+    circ = 2 * 3.1416 * 14
+    b.append(f'<circle cx="{rx_}" cy="{ry_}" r="14" stroke="{soft}" stroke-width="3"/>'
+             f'<circle cx="{rx_}" cy="{ry_}" r="14" stroke="{ac}" stroke-width="3" stroke-dasharray="{circ*.65:.1f} {circ:.1f}" transform="rotate(-90 {rx_} {ry_})"/>'
+             f'<text x="{rx_}" y="{ry_+4}" text-anchor="middle" class="m" font-size="11" stroke="none">12</text>')
+    b.append(bar(dx + 62, ry_ - 5, 60, ink, 3) + bar(dx + 62, ry_ + 7, 40, soft, 3))
+    b.append(f'<circle cx="{dx+26}" cy="{py+96}" r="3.5" fill="{page}"/><line x1="{dx+26}" y1="{py+100}" x2="{dx+26}" y2="{py+116}" stroke-dasharray="2 3"/>'
+             f'<rect x="{dx+22.5}" y="{py+118}" width="7" height="7" fill="{ink}"/>')
+    b.append(bar(dx + 40, py + 96, 70, ink, 3) + bar(dx + 40, py + 121, 54, ink, 3))
+    for k, dgt in enumerate("4821"):
+        bx_ = dx + 20 + k * 29
+        b.append(f'<rect x="{bx_}" y="{py+158}" width="24" height="28" rx="5"/>'
+                 f'<text x="{bx_+12}" y="{py+177}" text-anchor="middle" class="m" font-size="13" stroke="none">{dgt}</text>')
+    gx, gy = dx + 75, py + 238
+    b.append(f'<circle cx="{gx}" cy="{gy}" r="36" stroke="{soft}" stroke-width="1"/>'
+             f'<circle cx="{gx}" cy="{gy}" r="28" fill="{ink}" stroke="{ink}"/>'
+             f'<text x="{gx}" y="{gy+5}" text-anchor="middle" font-size="14" font-weight="700" style="fill:{page}" stroke="none">GO</text>')
+    # live link
+    ax, ay = x + 262, y + 150
+    b.append(f'<line x1="{px+158}" y1="{ay}" x2="{ax-6}" y2="{ay}" stroke-dasharray="2 4"/>'
+             f'<line x1="{ax+82}" y1="{ay}" x2="{dx-8}" y2="{ay}" stroke-dasharray="2 4"/>')
+    b.append(f'<path d="M{ax-12} {ay-5} L{ax-6} {ay} L{ax-12} {ay+5} M{dx-14} {ay-5} L{dx-8} {ay} L{dx-14} {ay+5}"/>')
+    b.append(f'<rect x="{ax}" y="{ay-18}" width="76" height="36" rx="6" fill="{page}"/>'
+             f'<text x="{ax+38}" y="{ay+4}" text-anchor="middle" class="m" font-size="10.5" stroke="none">GO API</text>'
+             f'<circle cx="{ax+76}" cy="{ay-18}" r="4" fill="{ac}" stroke="{ac}"/>')
+    b.append(f'<text x="{ax+38}" y="{ay-30}" text-anchor="middle" class="cap" style="font-size:9.5px" stroke="none">LIVE TRIP</text>')
+    return _g(t, "".join(b))
+
+
 ART = {"rateat": rateat, "chat": chat, "building": building, "booking": booking, "admin": admin,
-       "lesson": lesson, "graph": graph, "ride": ride, "studio": studio}
+       "lesson": lesson, "graph": graph, "ride": ride, "studio": studio, "riders": riders}

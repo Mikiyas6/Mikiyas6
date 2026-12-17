@@ -241,6 +241,37 @@
       "tags": []
     },
     {
+      "name": "2-End",
+      "featured": true,
+      "status": "IN BUILD · 2-END.COM",
+      "link": "https://2-end.com",
+      "art": "riders",
+      "tagline": "Moto, cab and parcel rides across Kigali. One app to ride, one to drive.",
+      "facts": [
+        [
+          "APPS",
+          "Rider + driver · Flutter"
+        ],
+        [
+          "PLATFORM",
+          "Go API · live trips over sockets"
+        ],
+        [
+          "FEATURES",
+          "Rides · parcels · MoMo · SOS"
+        ]
+      ],
+      "icons": [
+        "flutter",
+        "dart",
+        "go",
+        "firebase",
+        "googlemaps",
+        "openstreetmap"
+      ],
+      "tags": []
+    },
+    {
       "name": "2-End Ops",
       "status": "IN BUILD",
       "link": "https://2-end.com",

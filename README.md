@@ -17,13 +17,15 @@ Fullstack engineer in Kigali. I build with **Flutter** and **FastAPI**, and lead
 
 <a href="https://mostar.rw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-3-dark.svg"><img src="assets/generated/project-3-light.svg" width="100%" alt="Mostar Hotel: a boutique hotel in Kigali you can explore floor by floor in 3D."></picture></a>
 
+<a href="https://2-end.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-4-dark.svg"><img src="assets/generated/project-4-light.svg" width="100%" alt="2-End: moto, cab and parcel rides across Kigali, with a rider app and a driver app."></picture></a>
+
 <p>
-<a href="https://2-end.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-4-dark.svg"><img src="assets/generated/project-4-light.svg" width="49%" alt="2-End Ops: control room for Kigali rides, with a live map, trips, drivers and SOS."></picture></a>
-<a href="https://ayotech.rw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-5-dark.svg"><img src="assets/generated/project-5-light.svg" width="49%" alt="AYOtech: home of an AI product studio, with a 3D phone hero."></picture></a>
-<a href="https://www.3space.rw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-6-dark.svg"><img src="assets/generated/project-6-light.svg" width="49%" alt="3Space: book a meeting room by the hour, pay with MoMo."></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-7-dark.svg"><img src="assets/generated/project-7-light.svg" width="49%" alt="3Space Admin: bookings, rooms and payments for the front desk."></picture>
-<a href="https://github.com/Mikiyas6/Code2.codes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-8-dark.svg"><img src="assets/generated/project-8-light.svg" width="49%" alt="Code2.codes: learn algorithms on your phone."></picture></a>
-<a href="https://github.com/Mikiyas6/Competitive-Prograrmming"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-9-dark.svg"><img src="assets/generated/project-9-light.svg" width="49%" alt="Competitive Programming: 1,000+ problems solved."></picture></a>
+<a href="https://2-end.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-5-dark.svg"><img src="assets/generated/project-5-light.svg" width="49%" alt="2-End Ops: control room for Kigali rides, with a live map, trips, drivers and SOS."></picture></a>
+<a href="https://ayotech.rw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-6-dark.svg"><img src="assets/generated/project-6-light.svg" width="49%" alt="AYOtech: home of an AI product studio, with a 3D phone hero."></picture></a>
+<a href="https://www.3space.rw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-7-dark.svg"><img src="assets/generated/project-7-light.svg" width="49%" alt="3Space: book a meeting room by the hour, pay with MoMo."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-8-dark.svg"><img src="assets/generated/project-8-light.svg" width="49%" alt="3Space Admin: bookings, rooms and payments for the front desk."></picture>
+<a href="https://github.com/Mikiyas6/Code2.codes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-9-dark.svg"><img src="assets/generated/project-9-light.svg" width="49%" alt="Code2.codes: learn algorithms on your phone."></picture></a>
+<a href="https://github.com/Mikiyas6/Competitive-Prograrmming"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/project-10-dark.svg"><img src="assets/generated/project-10-light.svg" width="49%" alt="Competitive Programming: 1,000+ problems solved."></picture></a>
 </p>
 
 <br/>

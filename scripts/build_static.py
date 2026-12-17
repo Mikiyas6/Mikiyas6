@@ -111,8 +111,8 @@ def stack(t, p):
 
 # ── 04 Work: header only (cards are generated with live stars) ──────────────
 def work_header(t, p):
-    n_prod = sum(1 for x in p["projects"] if x.get("status") and x["status"] != "IN BUILD")
-    n_build = sum(1 for x in p["projects"] if x.get("status") == "IN BUILD")
+    n_prod = sum(1 for x in p["projects"] if x.get("status") and not x["status"].startswith("IN BUILD"))
+    n_build = sum(1 for x in p["projects"] if x.get("status", "").startswith("IN BUILD"))
     n_open = sum(1 for x in p["projects"] if x.get("repo"))
     out = [svg_open(W, 34, "Selected work", t),
            header(t, "01", "Selected work", f"{n_prod} shipped · {n_build} in build · {n_open} open source")]

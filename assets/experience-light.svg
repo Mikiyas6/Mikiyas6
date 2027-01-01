@@ -16,40 +16,42 @@
 <rect x="0" y="5" width="8" height="8" fill="#E4530F"/><text x="18" y="13" class="m" font-size="12" letter-spacing=".14em" font-weight="600">04</text><text x="48" y="13" class="m" font-size="12" letter-spacing=".14em">EXPERIENCE</text><text x="1000" y="13" text-anchor="end" class="cap">2024 — NOW</text><line x1="0" y1="24.5" x2="1000" y2="24.5" class="ink"/>
 <line x1="448.0" y1="44" x2="448.0" y2="408" class="hl" stroke-dasharray="2 4"/>
 <text x="454.0" y="54" class="cap">2024</text>
-<line x1="631.3" y1="44" x2="631.3" y2="408" class="hl" stroke-dasharray="2 4"/>
-<text x="637.3" y="54" class="cap">2025</text>
-<line x1="814.7" y1="44" x2="814.7" y2="408" class="hl" stroke-dasharray="2 4"/>
-<text x="820.7" y="54" class="cap">2026</text>
+<line x1="585.5" y1="44" x2="585.5" y2="408" class="hl" stroke-dasharray="2 4"/>
+<text x="591.5" y="54" class="cap">2025</text>
+<line x1="723.0" y1="44" x2="723.0" y2="408" class="hl" stroke-dasharray="2 4"/>
+<text x="729.0" y="54" class="cap">2026</text>
+<line x1="860.5" y1="44" x2="860.5" y2="408" class="hl" stroke-dasharray="2 4"/>
+<text x="866.5" y="54" class="cap">2027</text>
 <line x1="998.0" y1="44" x2="998.0" y2="408" class="hl" stroke-dasharray="2 4"/>
-<line x1="998.0" y1="40" x2="998.0" y2="408" stroke="#E4530F" stroke-width="1"/>
-<text x="992.0" y="54" text-anchor="end" class="cap ac">NOW</text>
+<line x1="860.9" y1="40" x2="860.9" y2="408" stroke="#E4530F" stroke-width="1"/>
+<text x="854.9" y="54" text-anchor="end" class="cap ac">NOW</text>
 <text x="0" y="86" font-size="14.5" font-weight="600">Fullstack Engineer</text>
 <text x="0" y="105" font-size="12.5" class="mu">AyoTech · Kigali</text>
 <text x="420" y="105" text-anchor="end" class="m mu" font-size="11">Nov 2026 – now</text>
-<rect x="967.4" y="88" width="30.6" height="8" fill="#E4530F"/>
+<rect x="837.6" y="88" width="23.3" height="8" fill="#E4530F"/>
 <line x1="0" y1="119.5" x2="420" y2="119.5" class="hl"/>
 <text x="0" y="142" font-size="14.5" font-weight="600">AI Trainer, LLM &amp; GenAI</text>
 <text x="0" y="161" font-size="12.5" class="mu">Revelo · Anthropic Claude project · Remote</text>
 <text x="420" y="161" text-anchor="end" class="m mu" font-size="11">Jan 2026 – May 2026</text>
-<rect x="814.7" y="144" width="76.4" height="8" fill="#1F2328"/>
+<rect x="723.0" y="144" width="57.3" height="8" fill="#1F2328"/>
 <line x1="0" y1="175.5" x2="420" y2="175.5" class="hl"/>
 <text x="0" y="198" font-size="14.5" font-weight="600">Fullstack Developer, Project Lead</text>
 <text x="0" y="217" font-size="12.5" class="mu">Rateat · Kigali</text>
 <text x="420" y="217" text-anchor="end" class="m mu" font-size="11">Jan 2025 – now</text>
-<rect x="631.3" y="200" width="366.7" height="8" fill="#E4530F"/>
+<rect x="585.5" y="200" width="275.4" height="8" fill="#E4530F"/>
 <line x1="0" y1="231.5" x2="420" y2="231.5" class="hl"/>
 <text x="0" y="254" font-size="14.5" font-weight="600">Head of Academy</text>
 <text x="0" y="273" font-size="12.5" class="mu">Africa to Silicon Valley (A2SV) · Kigali</text>
 <text x="420" y="273" text-anchor="end" class="m mu" font-size="11">May 2025 – Nov 2026</text>
-<rect x="692.4" y="256" width="290.3" height="8" fill="#1F2328"/>
+<rect x="631.3" y="256" width="217.7" height="8" fill="#1F2328"/>
 <line x1="0" y1="287.5" x2="420" y2="287.5" class="hl"/>
 <text x="0" y="310" font-size="14.5" font-weight="600">Flutter Developer, DSA Curriculum</text>
 <text x="0" y="329" font-size="12.5" class="mu">Code2Codes · Remote</text>
 <text x="420" y="329" text-anchor="end" class="m mu" font-size="11">Mar 2025 – Nov 2025</text>
-<rect x="661.9" y="312" width="137.5" height="8" fill="#1F2328"/>
+<rect x="608.4" y="312" width="103.1" height="8" fill="#1F2328"/>
 <line x1="0" y1="343.5" x2="420" y2="343.5" class="hl"/>
 <text x="0" y="366" font-size="14.5" font-weight="600">Backend Developer</text>
 <text x="0" y="385" font-size="12.5" class="mu">AfroChat AI · Abuja</text>
 <text x="420" y="385" text-anchor="end" class="m mu" font-size="11">Mar 2024 – May 2025</text>
-<rect x="478.6" y="368" width="229.2" height="8" fill="#1F2328"/>
+<rect x="470.9" y="368" width="171.9" height="8" fill="#1F2328"/>
 </svg>
